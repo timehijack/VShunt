@@ -54,7 +54,8 @@ VShunt collapses that into one pass: watch, cut and route along a single timelin
 - **Frame-accurate stepping** — the time field steps by hour, minute, second and centisecond: scroll over the segment under the cursor, or select it and use `↑` `↓` with `Tab` to switch fields, carrying and borrowing across units. Scrolling on the video steps by one of five configurable amounts.
 - **Two subtitle backends** — Doubao cloud ASR (the engine behind Jianying, more accurate, speaker separation, emotion and other extended fields) or on-device system recognition (Apple Speech on macOS, system speech recognition on Windows; no setup, audio never leaves the machine). SRT / VTT / JSON can also be imported, with validation and a summary of what the file carries beforehand — or export the audio and a result template to your own tooling.
 - **Batch processing** — multi-select files in a folder to generate proxies or transcribe subtitles; a serial queue runs items one by one, and a single failure does not block the rest.
-- **Native experience** — customizable shortcuts, light and dark appearance, five UI languages (Simplified Chinese / English / Japanese / Korean / Russian), onboarding and a separate tutorial window, and long tasks that can move to the background.
+- **Light and dark appearance** — follows the system appearance by default, or lock it to light or dark in Settings. The main window, export sheets and settings all switch together, and the saved mode is applied before the window appears, so there is no flash of the wrong theme; a change takes effect immediately and is remembered.
+- **Native experience** — customizable shortcuts, five UI languages (Simplified Chinese / English / Japanese / Korean / Russian), onboarding and a separate tutorial window, and long tasks that can move to the background.
 
 ## Precision control
 
@@ -154,7 +155,7 @@ Most shortcuts can be changed in Settings. `⌘F` / `⌘D`, the `Shift` combinat
 ## Privacy and network
 
 - Playback, cutting and export all happen locally, with no relay service involved.
-- Cloud transcription requires your own Doubao API key and OSS / TOS storage credentials. Credentials are stored only in the local app configuration and used only for the services you configure. With cloud transcription, only the audio is uploaded to your own object storage, and the remote audio object is deleted automatically once recognition finishes; the video file itself is never uploaded.
+- Cloud subtitle recognition uploads audio only: with cloud recognition the audio goes to VShunt's own cloud storage and is deleted once recognition finishes; with the direct Volcengine path it goes to your own OSS / TOS bucket and is likewise deleted afterwards. Neither uploads the video file, and credentials such as the API Key stay local.
 - If you prefer not to use the cloud, switch to on-device system recognition (Apple Speech on macOS, system speech recognition on Windows) and the audio never leaves your machine.
 - VShunt only marks and exports. It never deletes source files.
 
