@@ -1,90 +1,47 @@
 {
-  "build" : 5,
+  "build" : 6,
   "channel" : "stable",
   "critical" : false,
   "downloads" : [
     {
       "kind" : "oss",
-      "sha256" : "b2917ef6e4af29411c3239bb8ca5c953b1285d9831f4afd535cb35f392738dfc",
-      "size" : 76481494,
-      "url" : "https://vshunt.oss-cn-guangzhou.aliyuncs.com/VShunt-1.1.0-b5-macos-universal.dmg"
+      "sha256" : "22215299966b9596408931640a33fa01db8a232f1cf0ce7a24818120f661cea9",
+      "size" : 76753283,
+      "url" : "https://vshunt.oss-cn-guangzhou.aliyuncs.com/VShunt-1.1.1-b6-macos-universal.dmg"
     },
     {
       "kind" : "github",
-      "sha256" : "b2917ef6e4af29411c3239bb8ca5c953b1285d9831f4afd535cb35f392738dfc",
-      "size" : 76481494,
-      "url" : "https://github.com/timehijack/VShunt/releases/download/v1.1.0/VShunt-1.1.0-b5-macos-universal.dmg"
+      "sha256" : "22215299966b9596408931640a33fa01db8a232f1cf0ce7a24818120f661cea9",
+      "size" : 76753283,
+      "url" : "https://github.com/timehijack/VShunt/releases/download/v1.1.1/VShunt-1.1.1-b6-macos-universal.dmg"
     }
   ],
   "notes" : {
     "en" : [
-      "This release adds VShunt cloud recognition, so you can use the VShunt cloud service without applying for a Volcengine account or configuring storage. A unified pre-export check now runs before every export, flagging upscaling, frame rates above the source, unavailable hardware encoding, possible image-quality or color-format loss, larger-than-expected files, and unavailable presets. Issues that need changes can be fixed right next to the warning. Preset management is also improved: save frequently used export settings as My Presets for easier organizing and selection. Buttons, fields, and menus now share a more consistent design, Feedback & Suggestions is new in Settings, and Settings opens in its own window for easier browsing and switching.",
-      "New · Cloud recognition: Use the VShunt cloud service directly, with no Volcengine account or storage setup required",
-      "New · Before Export: Every export entry point runs the same checks before starting, including upscaling, a frame rate above the source, unavailable hardware encoding, possible image-quality or color-format loss, files that may become larger, and unavailable presets; items you can continue with are distinguished from items that need changes",
-      "New · Adjust in place: When an issue must be fixed, change that segment's export settings next to the warning without returning to the segment list, then start exporting after the issues are resolved",
-      "New · My Presets: Save frequently used export settings as personal presets, with edit, rename, import/export, and default-preset options; built-in presets can be shown or hidden and selected directly from the export menu",
-      "New · Recognition options: Audio quality presets are new, and manual recognition can use the original audio stream",
-      "New · Feedback & Suggestions: Submit issues or suggestions and view replies from Settings",
-      "UI · Basic controls: Buttons, fields, and menus share a consistent style; primary actions stand out and renaming or choosing export settings feels more direct",
-      "UI · Recognition guidance: Recognition options and availability are clearer; if subtitles fail to load, you can retry recognition directly, and interrupted tasks can be checked again for results",
-      "UI · Settings window: Settings now opens as a separate window and is fully localized",
-      "Fix · Scroll gestures not responding in some areas at the top or middle of the player"
-    ],
-    "ja" : [
-      "このバージョンでは VShunt のクラウド字幕認識を利用できるようになりました。火山引擎（Volcengine）のアカウント申請やストレージ設定は不要で、VShunt クラウドサービスをそのまま使えます。書き出し前には統一チェックを行い、解像度の拡大、ソースより高いフレームレート、ハードウェアエンコードの不可、画質やカラー形式の低下、ファイルサイズ増加、プリセットの無効などを事前に通知します。調整が必要な項目は、警告のすぐ横から変更できます。プリセット管理も改善され、よく使う書き出し設定を「マイプリセット」として保存し、整理・選択しやすくなりました。ボタン、入力欄、メニューなどの基本操作を統一し、設定には「フィードバックとご意見」を追加。設定ウィンドウは独立したウィンドウになり、閲覧と切り替えがより自然になりました。",
-      "新機能 · クラウド認識：VShunt クラウドサービスをそのまま利用でき、Volcengine アカウントの申請やストレージ設定なしで字幕認識を始められます",
-      "新機能 · 書き出し前チェック：すべての書き出し入口で開始前に同じチェックを実行。解像度の拡大、ソースより高い fps、ハードウェアエンコードの不可、画質・カラー形式の低下、ファイルサイズ増加、プリセットの無効などを事前に洗い出し、続行可能な項目と要調整の項目を区別して表示します",
-      "新機能 · その場で調整：対応が必要な問題があっても、セグメント一覧に戻らず、警告のすぐ横でそのセグメントの書き出し設定を変更できます。調整後に書き出しを開始できます",
-      "新機能 · マイプリセット：よく使う書き出し設定を自分のプリセットとして保存し、編集・名前変更・読み込み／書き出し・デフォルト設定が可能。内蔵プリセットは表示／非表示を選べ、書き出しメニューから直接選択できます",
-      "新機能 · 認識設定：音声品質の選択肢を追加。手動認識では元の音声ストリームも利用できます",
-      "新機能 · フィードバックとご意見：設定から問題や要望を送信し、返信を確認できます",
-      "UI · 基本操作：ボタン、入力欄、メニューのスタイルを統一し、主要操作を分かりやすくしました。名前変更や書き出し設定の選択もよりスムーズです",
-      "UI · 認識ガイド：認識方法と利用可能状況がより明確になりました。字幕の読み込みに失敗した場合はその場で再認識でき、中断したタスクの結果も確認を続けられます",
-      "UI · 設定ウィンドウ：設定を独立したウィンドウに変更し、多言語対応も補完しました",
-      "修正 · プレーヤー上部または中央の一部領域でスクロールしても反応しない問題"
-    ],
-    "ko" : [
-      "이번 버전부터 VShunt 클라우드 자막 인식을 사용할 수 있습니다. Volcengine 계정을 신청하거나 스토리지를 설정할 필요 없이 VShunt 클라우드 서비스를 바로 이용할 수 있습니다. 내보내기 전에 통합 검사가 실행되어 해상도 확대, 소스보다 높은 프레임 레이트, 하드웨어 인코딩 불가, 화질 또는 색상 형식 저하, 파일 크기 증가, 프리셋 사용 불가 등의 상황을 미리 알려 줍니다. 수정이 필요한 항목은 경고 바로 옆에서 변경할 수 있습니다. 프리셋 관리도 개선되어 자주 쓰는 내보내기 설정을 '내 프리셋'으로 저장하고 더 편리하게 관리하고 선택할 수 있습니다. 버튼, 입력 필드, 메뉴 등 기본 상호작용을 통일했고 설정에 '피드백 및 의견'이 추가되었습니다. 설정 창은 독립된 창으로 바뀌어 더 자연스럽게 둘러보고 전환할 수 있습니다.",
-      "새 기능 · 클라우드 인식: VShunt 클라우드 서비스를 바로 사용할 수 있으며 Volcengine 계정 신청이나 스토리지 설정 없이 자막 인식을 시작할 수 있습니다",
-      "새 기능 · 내보내기 전 확인: 모든 내보내기 진입점에서 시작 전에 같은 검사를 실행합니다. 해상도 확대, 소스보다 높은 fps, 하드웨어 인코딩 불가, 화질·색상 형식 저하, 파일 크기 증가, 프리셋 사용 불가 등을 미리 나열하고 계속할 수 있는 항목과 수정이 필요한 항목을 구분해 보여 줍니다",
-      "새 기능 · 자리에서 수정: 처리해야 할 문제가 있어도 세그먼트 목록으로 돌아가지 않고 경고 바로 옆에서 해당 세그먼트의 내보내기 설정을 변경한 뒤 내보내기를 시작할 수 있습니다",
-      "새 기능 · 내 프리셋: 자주 쓰는 내보내기 설정을 개인 프리셋으로 저장하고 편집, 이름 변경, 가져오기/내보내기, 기본값 지정을 할 수 있습니다. 내장 프리셋은 표시 여부를 선택할 수 있으며 내보내기 메뉴에서 바로 선택할 수 있습니다",
-      "새 기능 · 인식 설정: 오디오 품질 옵션이 추가되었고 수동 인식에서 원본 오디오 스트림을 사용할 수 있습니다",
-      "새 기능 · 피드백 및 의견: 설정에서 문제나 제안을 제출하고 답변을 확인할 수 있습니다",
-      "UI · 기본 상호작용: 버튼, 입력 필드, 메뉴 스타일을 통일하고 주요 작업을 더 명확하게 만들었습니다. 이름 변경과 내보내기 설정 선택도 더 편리해졌습니다",
-      "UI · 인식 안내: 인식 방식과 사용 가능 상태가 더 명확해졌습니다. 자막을 불러오지 못한 경우 바로 다시 인식할 수 있고 중단된 작업의 결과도 계속 조회할 수 있습니다",
-      "UI · 설정 창: 설정이 독립된 창으로 변경되었고 다국어 지원도 보완되었습니다",
-      "수정 · 플레이어 상단 또는 중간 일부 영역에서 스크롤이 응답하지 않던 문제"
-    ],
-    "ru" : [
-      "В этой версии появилось облачное распознавание субтитров VShunt: облачным сервисом можно пользоваться сразу, без регистрации аккаунта Volcengine и настройки хранилища. Перед экспортом теперь выполняется единая проверка: увеличение разрешения, частота кадров выше исходной, недоступное аппаратное кодирование, возможная потеря качества или изменение цветового формата, увеличение размера файла и недоступные пресеты. Пункты, требующие изменений, можно исправить прямо рядом с предупреждением. Управление пресетами стало удобнее: часто используемые настройки экспорта можно сохранять в «Мои пресеты». Кнопки, поля ввода и меню приведены к единому стилю, а в настройках появился раздел «Отзывы и предложения». Окно настроек теперь открывается отдельно — просматривать разделы и переключаться между ними удобнее.",
-      "Новое · Облачное распознавание: сервис VShunt доступен напрямую; регистрация аккаунта Volcengine и настройка хранилища не нужны",
-      "Новое · Проверка перед экспортом: все способы экспорта перед началом выполняют одинаковую проверку — увеличение разрешения, частота кадров выше исходной, недоступное аппаратное кодирование, возможная потеря качества или изменение цветового формата, вероятное увеличение файла и недоступные пресеты. Пункты, которые не мешают продолжить экспорт, и пункты, требующие изменений, показываются отдельно",
-      "Новое · Исправление на месте: если проблема требует изменений, настройки экспорта этого сегмента можно изменить прямо рядом с предупреждением, не возвращаясь к списку сегментов, а затем начать экспорт",
-      "Новое · Мои пресеты: часто используемые настройки экспорта сохраняются в личные пресеты; поддерживаются редактирование, переименование, импорт и экспорт, а также назначение пресета по умолчанию. Встроенные пресеты можно показывать или скрывать и выбирать прямо в меню экспорта",
-      "Новое · Параметры распознавания: добавлены варианты качества аудио, а при ручном распознавании можно использовать исходный аудиопоток",
-      "Новое · Отзывы и предложения: из настроек можно отправить проблему или предложение и посмотреть ответ",
-      "Интерфейс · Основные элементы: кнопки, поля ввода и меню оформлены единообразно, главные действия заметнее; переименовывать фрагменты и выбирать параметры экспорта стало удобнее",
-      "Интерфейс · Подсказки по распознаванию: способы распознавания и их доступность показаны понятнее; если субтитры не загрузились, можно сразу повторить распознавание, а прерванную задачу — снова проверить на наличие результата",
-      "Интерфейс · Окно настроек: настройки открываются в отдельном окне, локализация дополнена",
-      "Исправлено · Прокрутка не реагировала в некоторых областях в верхней и средней части плеера"
+      "This release lets you clean up the source file in one click after exporting, adds 1.25× playback, improves the system menu, and reworks the export progress and completion pages for a cleaner, simpler interface.",
+      "New · Delete source: After exporting, check \"Delete source file\" to quickly clean up the source file",
+      "New · Video info: Adds video and audio bitrate",
+      "New · Playback speed: A new 1.25× option",
+      "UI · System menu: Improved system menu items",
+      "UI · Export progress: Clearer progress and encoder info, with batches easier to read",
+      "UI · Export completion: Redesigned, so results are clear at a glance",
+      "UI · Group picker: Supports clearing groups and is easier to use",
+      "UI · Export settings: One-click access to archive settings"
     ],
     "zh-Hans" : [
-      "这一版新增 VShunt 云端字幕识别，无需自行申请火山账号、配置存储，使用 VShunt 云端服务更省心。导出前新增统一检查：分辨率放大、帧率高于源、硬件编码不可用、画质或色彩格式可能下降、文件可能变大、预设不可用等情况都会提前说明；必须调整的问题可以直接在提示旁修改。预设管理也更完善，常用导出配置可以保存为「我的预设」，管理和选用更方便。按钮、输入框、菜单等基础交互完成了一轮统一，设置中还新增了「反馈与建议」。设置窗口改为独立窗口，浏览和切换更自然。",
-      "新增功能 · 云端识别：可直接使用 VShunt 云端服务，无需自行申请火山账号、配置存储，字幕识别更省心",
-      "新增功能 · 导出前检查：所有导出入口在开始前统一检查，提前列出分辨率放大、帧率高于源、硬件编码不可用、画质或色彩格式可能下降、文件可能变大、预设不可用等情况，并区分可继续与需调整的问题",
-      "新增功能 · 检查内调整：遇到必须处理的问题时，不用返回片段列表，可直接在对应提示旁修改该片段的导出设置，处理完成后再开始导出",
-      "新增功能 · 我的预设：常用导出配置可以保存为自己的预设，支持编辑、改名、导入导出和设为默认；内置规格可按需显示或隐藏，导出菜单中直接选用",
-      "新增功能 · 识别设置：新增音频质量档位，手动识别支持使用原始音频",
-      "新增功能 · 反馈与建议：设置中新增反馈入口，可以提交问题、建议并查看回复",
-      "UI · 基础交互：按钮、输入框和菜单样式统一，主要操作更突出，改名、规格选择等操作更顺手",
-      "UI · 识别引导：识别方式和可用状态更清楚；字幕加载失败时可直接重新识别，中断的任务也可以继续查询结果",
-      "UI · 设置窗口：设置改为独立窗口，并补齐多语言",
-      "修复 · 播放器顶部或中部部分区域滚动没有响应的问题"
+      "这一版可导出后一键清理源文件，新增 1.25 倍速播放，优化了系统菜单，并重做了导出进度与完成页，界面更简洁清爽。",
+      "新增功能 · 删除源文件：导出后可通过勾选「删除源文件」，快速清理源文件",
+      "新增功能 · 视频信息：新增视频、音频码率",
+      "新增功能 · 播放倍速：新增 1.25 倍速",
+      "UI · 系统菜单：优化系统菜单项",
+      "UI · 导出进度：进度与编码信息更清晰，批量导出更直观",
+      "UI · 导出完成：重新排版，结果一目了然",
+      "UI · 分组弹框：支持清除分组，更顺手",
+      "UI · 导出设置：一键进入归档设置"
     ]
   },
   "platform" : "macos",
-  "publishedAt" : "2026-12-08T12:29:01Z",
+  "publishedAt" : "2026-12-12T03:12:32Z",
   "schema" : 3,
-  "version" : "1.1.0"
+  "version" : "1.1.1"
 }
