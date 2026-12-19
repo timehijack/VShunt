@@ -136,6 +136,10 @@ VShunt 目前以二进制形式发布。公开仓库 [timehijack/VShunt](https:/
 
 在 [GitHub Releases](https://github.com/timehijack/VShunt/releases) 下载最新版本（macOS DMG / Windows Setup）。
 
+## 更新记录
+
+完整版本变更记录见 [CHANGELOG.md](CHANGELOG.md)；各版本安装包与发布说明见 [GitHub Releases](https://github.com/timehijack/VShunt/releases)。
+
 ## 默认快捷键
 
 快捷键绝大多数可在设置中修改；`⌘F` / `⌘D`、`Shift` 组合以及 `空格`、`Esc` 为固定快捷键，不可修改。

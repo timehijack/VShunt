@@ -133,6 +133,10 @@ Source for both platforms is being prepared and will be published in the same re
 
 Get the latest release (macOS DMG / Windows Setup) from [GitHub Releases](https://github.com/timehijack/VShunt/releases).
 
+## Changelog
+
+See [CHANGELOG.en.md](CHANGELOG.en.md) for the full version history, and [GitHub Releases](https://github.com/timehijack/VShunt/releases) for installers and release notes.
+
 ## Default shortcuts
 
 Most shortcuts can be changed in Settings. `⌘F` / `⌘D`, the `Shift` combinations, and `Space` / `Esc` are fixed.

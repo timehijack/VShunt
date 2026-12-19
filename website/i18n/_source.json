@@ -1,0 +1,2707 @@
+[
+  {
+    "key": "不只是自媒体人<br>的<em>存储救星</em>",
+    "where": "fragment",
+    "page": "index.html"
+  },
+  {
+    "key": "VShunt 把这一整套压缩成一次操作：在<b>一条时间线</b>上边看边选、边切边分流，每段素材在切分时就标记保留或废弃，并指定导出规格，最后一次性导出。原片即可放心删除，只为好片留空间，不为废片留位置。",
+    "where": "fragment",
+    "page": "index.html"
+  },
+  {
+    "key": "<span>播放<b>1</b>遍</span><span>回看<b>0</b>次</span><span>导出<b class=\"hot\" id=\"opExports\">0</b>次</span>",
+    "where": "fragment",
+    "page": "index.html"
+  },
+  {
+    "key": "不是剪辑软件的<br>功能简化复刻版",
+    "where": "fragment",
+    "page": "index.html"
+  },
+  {
+    "key": "比剪辑软件轻<span>（几乎无感的内存占用）</span>，<br>比播放器能剪<span>（原生播放器级的筛片手感）</span>。",
+    "where": "fragment",
+    "page": "index.html"
+  },
+  {
+    "key": "VShunt 分流 — 视频无损剪辑与素材分流，批量剪辑导出与压缩，节省存储空间",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "VShunt 是原生视频无损剪辑与素材分流工具：一条时间线完成选片、切分，片段可按原片无损复制（不重新编码）、压缩到 4K/1080p 或仅提取音频。导出前先确认位置，可按 A–Z 分组、按规格自动建目录，一次批量导出后即可放心删除原片，节省硬盘空间。支持字幕识别、时间线波形、自定义转码参数与导出模板，下载即用。",
+    "where": "attr",
+    "page": "index.html"
+  },
+  {
+    "key": "无损剪辑,素材管理,视频压缩,不重新编码,视频素材分流,素材分流,批量剪辑,批量导出,提取音频,删除原片,节省硬盘空间,视频剪辑工具,ffmpeg 图形界面,字幕识别,导出归档,分组导出,自定义导出目录,macOS 视频工具,Windows 视频工具",
+    "where": "attr",
+    "page": "index.html"
+  },
+  {
+    "key": "VShunt 分流",
+    "where": "attr",
+    "page": "index.html"
+  },
+  {
+    "key": "VShunt 分流 — 视频无损剪辑与素材分流，按需压缩、批量导出省存储",
+    "where": "attr",
+    "page": "index.html"
+  },
+  {
+    "key": "原生无损剪辑工具：一条时间线完成选片、切分、转码与批量导出，原片直接复制不重新编码；导出前确认位置，按 A–Z 分组与规格自动归档，原片即可放心删除，只为好片留空间。",
+    "where": "attr",
+    "page": "index.html"
+  },
+  {
+    "key": "VShunt 分流 — 原生视频无损剪辑与素材分流工具",
+    "where": "attr",
+    "page": "index.html"
+  },
+  {
+    "key": "VShunt 的开发与发行方，负责 VShunt 分流桌面应用的开发、发布与维护。",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "只为好片留空间，不为废片留位置。",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "VShunt 分流器",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "VShunt 分流官方站点：原生视频无损剪辑与素材管理工具，支持源片复制、无损剪辑、按段压缩、纯音频提取与批量导出。",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "VShunt 分流 — 视频无损剪辑与素材管理，批量剪辑导出与压缩，节省存储空间",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "VShunt 是 macOS 与 Windows 双平台的原生视频无损剪辑与素材管理工具：一条时间线完成选片、切分、按需压缩与批量导出，源片复制不重新编码，导出后可按 A–Z 分组与规格归档。",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "视频无损剪辑,不重新编码,视频压缩,素材管理,批量导出,提取音频,节省硬盘空间,ffmpeg 图形界面,字幕识别,分组归档,macOS 视频工具,Windows 视频工具",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "VShunt（分流）是一款面向 macOS 与 Windows 的原生视频无损剪辑与素材分流工具。它不做多轨创作，只解决粗剪阶段的存储问题：在一条时间线上把长素材按用途切开，为每段指定导出规格——源片复制、按预设或自定义参数压缩、仅提取音频或直接废弃——一次批量导出后即可清理原片。VShunt 不会自动删除源文件；视频始终留在本机，云端字幕识别为可选能力。",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "按用途切分长视频素材并批量导出，源片复制不重新编码，压缩片段按规格重新编码，导出后即可清理原片。",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "视频无损剪辑与素材分流工具",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "视频无损剪辑,不重新编码,源片复制,视频压缩,素材分流,批量导出,提取音频,代理文件,字幕识别,导出模板,分组归档,ffmpeg 图形界面,节省硬盘空间",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "macOS 26.0 及以上（Apple Silicon）；Windows 10 / 11（x64）",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "macOS 26.0 及以上且为 Apple Silicon；Windows 10 / 11 x64。解码与编码能力已打包进应用，无需安装额外依赖。",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "Apple Silicon（macOS）；x64（Windows）",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "帧级切分：按 X 自动分段，切口可对齐字幕停顿与波形",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "源片复制：直接复制原片数据，不重新编码，画质无损",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "按段压缩：六档预设或自定义分辨率、帧率、码率，分辨率不放大",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "纯音频提取：只复制原音轨，不重新编码",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "批量导出：时间线上所有片段按各自规格一次导出",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "分组归档：A–Z 分组自动建同名文件夹，再按导出规格建子目录",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "双后端字幕：豆包云端 ASR 与系统本机识别共用同一套字幕工程",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "批量代理：为高码率素材批量生成轻量替代文件",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "导出模板：保存编码参数组合，可为片段一键套用",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "原生实现：macOS 走 AVFoundation，Windows 基于 libmpv，不套浏览器内核",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "会重新编码吗？画质会掉吗？",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "不一定。标记为源片复制的片段直接复制原片数据，不重新编码，画质与源片完全一致，导出速度接近磁盘复制；只有选择压缩预设或自定义规格的片段才重新编码，此时按源视频的编码输出（H.264 素材输出 H.264，HEVC 输出 HEVC）。",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "可以只压缩、不剪辑吗？",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "可以。导入后不切分，把整条素材指定压缩预设或自定义规格直接导出即可；也可以只把整条素材的音频提取出来。",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "一次能导出多个片段吗？",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "可以。时间线上所有保留的片段会按各自指定的规格一次批量导出，也支持单独导出某一段或单独提取某段音频。",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "和 Electron / WebView 套壳工具有什么区别？",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "VShunt 两端都直接调用系统原生能力：macOS 版走 AVFoundation / AppKit，Windows 版基于 libmpv 渲染，都不经过浏览器内核。用起来的区别是：拖动时间线画面随手走，逐帧和滚轮微调即按即到、不回弹。早期的 WebView 版本在这些地方达不到要求，所以改用原生实现重写。",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "Windows 版和 macOS 版有什么区别？",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "Windows 版是独立原生实现，不是简单移植：播放器基于 libmpv，波形、帧级 seek、快捷键与批量分流都按 Windows 习惯重做。首版支持 Windows 10 / 11（x64）；分流逻辑、导出规格与工程数据与 macOS 版一致。",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "会帮我删掉原片吗？",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "不会。VShunt 只做标记和导出，删除权始终在你手里。你可以先按分流结果把需要的片段全部导出，确认无误后再自己清理原片。",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "工程文件和导出结果保存在哪里？",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "都放在源视频旁边，方便一起搬移和备份。工程数据在源视频同目录的 vshunt-data/视频名/ 下：project.json 保存切割点、片段命名、分组与导出标记，同目录还有字幕和波形缓存；导出结果默认在源视频同目录的 视频名/ 文件夹，按片段名称与时间戳命名。导出前可另选位置、按 A–Z 分组或按导出规格自动建子目录，目录树在导出前就能预览。",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "必须配置 API Key 才能用吗？",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "不必须。切分、片段管理、时间线、波形、导出以及 Apple Speech 本地字幕识别都可以直接使用。只有豆包云端识别与 OSS / TOS 存储需要自行配置凭证。",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "我的视频会被上传吗？",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "本地识别路径不会上传音频。选择豆包云端识别时，音频会上传到你自己配置的对象存储，识别结束自动删除远端音频对象；视频文件本身不会被上传。",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "支持哪些输入和输出格式？",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "输入推荐 mp4 / mov，常见格式基本都能打开。不需要压缩的片段直接复制原片；需要压缩时按源视频的编码重新编码（H.264 素材输出 H.264，HEVC 素材输出 HEVC），容器可选 MP4 或 MOV，分辨率、帧率、码率都能自定义，也内置原分辨率高画质 / 小体积、4K、1080p、720p、480p 六档场景预设，按源分辨率限制不放大；纯音频直接复制原音轨，格式跟随源文件，常见为 AAC。",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "macOS 版为什么要求 macOS 26.0？",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "macOS 版本地字幕识别依赖系统的 SpeechAnalyzer 语音框架，它从 macOS 26.0 才开始提供，因此最低系统版本为 macOS 26.0。Windows 版使用系统自带语音识别，不受此限制。",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "如何卸载？",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "macOS 把 Applications 中的 VShunt 移到废纸篓；Windows 在「设置 → 应用」中卸载。工程数据跟随视频保存在同目录的 vshunt-data/，模板与配置分别保存在 ~/Library/Application Support/VShunt 与 %APPDATA%\\VShunt，如需彻底清理可一并删除。",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "如何用 VShunt 完成一次素材分流",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "在一条时间线上完成识别、切分、分流与导出，原片不会被自动删除。",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "识别",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "先识别字幕，通过文字快速判断对话类素材内容，按关键词搜索并直接跳转到对应位置。",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "切分",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "按 X 键自动分段，无需单独设置入点和出点；结合字幕与波形，把切口落在一句话的停顿上。",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "分流",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "为每段指定处理方式：源片复制、预设压缩、自定义规格、仅提取音频或直接废弃，并用 A–Z 字母分组。",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "导出",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "确认导出位置与目录结构后一次性批量导出全部片段；VShunt 不会自动删除原片，确认结果后再自行清理。",
+    "where": "jsonld",
+    "page": "index.html"
+  },
+  {
+    "key": "已套用",
+    "where": "css",
+    "page": "index.html"
+  },
+  {
+    "key": "· 分流",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "工作流",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "归档",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "亮点",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "字幕",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "规格",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "常见问题",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "更新记录",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "简体中文",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "日本語",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "下载 VShunt",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "VShunt · 素材分流器 / 视频压缩 · 素材管理 · 无损剪辑",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "VShunt 按需分配每一段素材的导出规格：用于调色的 Log 原片无损留作母版，高码率相机素材可原分辨率压低码率，日常回看、发布分享的转为 1080p，也可仅保留原始音频，多余的片段则直接废弃。不用为每段另开时间线，也不用逐段导出——边看边切，一遍走完就能批量导出。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "看看能做什么",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "下载即用",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "片段-1",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "未标记",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "母版 · MOV",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "片段-2",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "片段-3",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "废弃 · 忽略",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "片段-4",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "片段-5",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "仅音频 · AAC",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "节省 66%",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "原片 18.4 GB → 保留 6.2 GB",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "母版",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "1080p 留存",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "废弃片段 · 未导出",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "4K 压缩",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "纯音频",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "按 X 切分，时间线自动切段。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "帧级切分",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "时间线 + 波形",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "双后端字幕",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "批量代理",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "导出模板",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "分组归档",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "按需分流",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "多语言支持",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "全留太贵，全删太狠。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "素材只会越拍越多：一小时 4K 可能上百 GB。全留着，存储成本一直涨；全删了，又怕以后还要用。真正卡住的往往不是「剪得慢」，而是素材从来没有按价值分流。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "P.01 / 两难",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "留着占地方，",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "删了怕后悔",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "一条拍完的片子里，真正要留的可能只有几分钟：一段留作母版，一段只发平台，一段只要声音，其余都是废片。它们本来就在同一段素材里，删除时只能整条赌运气。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "P.02 / 断点",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "选、剪、分、导，",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "散落在四个地方",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "传统软件也能剪辑和导出，但选片段、标入点出点、逐段设置导出参数各在一处，无法在一条时间线上一次完成，多个片段就得重复多轮。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "P.03 / 代价",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "时间花在重复操作，",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "空间留给废片",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "逐段导出、单独抽音频、再用表格记下哪些能删；手写 ffmpeg 还要为每一段拼参数。真正有用的素材，并没有因此变得更好找。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "四步，从素材到交付。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "不来回切时间线，不反复调整导出。只需一遍即可完成选片、剪辑、转码设定和导出规整。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "对话类素材仅凭画面难以判断价值。先识别字幕，通过文字快速了解每段内容，按关键词搜索并直接跳转。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "不用单独设入点和出点：X 键即可自动分段。配合字幕和波形，切口能精确落在一句话的停顿上。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "点击片段或使用快捷键，为每段指定处理方式：源片复制、预设压缩、自定义规格、仅提取音频，或直接废弃忽略。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "按照既定参数即可一次性全部导出，也支持单独导出每一段，不用每个片段挨个操作。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "⌘F 留，⌘D 弃，",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "一条时间线装下整个工作流。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "按 X 切分后根据需要使用 ⌘F 将片段标记为\"保留\"，或 ⌘D 将片段标记为\"废弃\"；需要别的规格或名称，在片段列表里顺手改掉。每段在标记时就已指定规格，不用逐段导出。筛片即分流，只需一遍。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "⌘F 默认导出 ·",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "· 源片复制 · MOV",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "保留 · 默认母版",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "废弃 · 不导出",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "播放头停在切点上时，⌘F / ⌘D 标记的是刚看完的那一段；已经播过切点，用",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "补标上一段。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "待标记",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "导出全部",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "边看边切，每次切分完顺手就能完成分流。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "导出参数，完全由你定。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "分辨率、码率、帧率等参数都能逐项修改，也可以用 6 档预设一键套用。机器支持硬件编码时，可以把编码交给硬件媒体引擎（macOS 为 VideoToolbox，Windows 为对应硬件编码器），导出速度快数倍、功耗更低；",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "系统预设",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "点按任意参数即可修改；改完可以存成模板。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "容器",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "跟随源",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "视频编码",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "跟随源编码",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "编码方式",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "软件 · x264 / x265",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "分辨率",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "码率策略",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "质量优先",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "码率优先",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "码率 / 质量",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "帧率",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "音频",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "直接复制原音轨",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "自定义参数",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "编辑",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "存为模板",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "系统预设 · 内置",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "自由切换",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "原分辨率 · 高画质",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "软编 · CRF 18 · slow",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "原分辨率 · 小体积",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "软编 · CRF 25 · faster",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "4K 交付",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "硬编优先 · 回退 CRF 20",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "1080p 交付",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "软编 · CRF 20 · medium",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "720p 分享",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "软编 · CRF 23 · fast",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "480p 预览",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "软编 · CRF 28 · veryfast",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "源片复制",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "运动相机",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "日常分享",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "新模板",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "2.7K · 2704×1520 · 质量优先",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "一套参数存成模板，下一段直接套用；也可以从系统预设开始改。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "导完就归好，",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "交付不用再整理。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "导出前先看一眼最终目录：这次会生成哪些文件夹、每个文件夹放几个文件，确认无误再开始。片段可以按 A–Z 分组，导出时同组自动收进同一个文件夹；不同规格也各归各的子目录，导完不用再手动搬。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "导出设置",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "19 个片段 · 2 个分组（A / B）· 含音频",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "导出位置",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "恢复默认",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "更改…",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "创建视频名子目录",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "归档方式",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "按需开启",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "按分组导出",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "按规格归档",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "分组开关会按当前内容自动判断；其它设置本次使用期间记住。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "预览",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "19 个文件",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "6 个目录",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "按本次实际导出的内容统计，没分组的片段直接放在根目录。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "将写入 19 个文件 · 6 个目录",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "取消",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "A / 先确认，再导出",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "导出前，位置先看清",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "批量导出、单段视频、单段音频、整片音频提取，都会先问一句「存到哪、怎么分」。位置可以另选，也能一键恢复默认；这次选的目录，本次使用期间一直有效，不用每次重选。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "B / 26 个分组",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "片段归组，字母即目录",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "给片段贴个 A–Z 的字母标签，比如 A 是客户交付、B 是素材备份；点一下就能改，也能直接按字母键选。导出时同组自动进同一个文件夹，标签颜色和文件夹名都能改成自己习惯的叫法。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "C / 按规格归档",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "每条规格，各进各的目录",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "母版、音频和不同分辨率各建一个文件夹，名字按格式或分辨率来（比如",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "、",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "），一眼知道里面是什么。改某个文件夹的名字，也不会把其它文件夹跟着改乱。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "颜色和文件夹名都能改；工程在 macOS 与 Windows 之间互传，也不会生成对方打不开的文件夹。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "同一段素材，不同用途落到不同目录：母版、4K、1080p、纯音频各归各位。导出完成的明细会标出分组字母，「打开目录」直达导出根目录——把整个文件夹交给对方，就是一次交付。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "精确，不靠放大时间线。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "筛片时要能快速浏览，剪辑时要能精确停顿。在 VShunt 里，每一步走多远由你决定：时间框按时、分、秒、厘秒逐段步进，画面上滚动则按档位步进；鼠标和键盘都有对应的操作。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "A / 按段步进",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "时 · 分 · 秒 · 厘秒",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "鼠标停在哪一段，滚轮就调哪一段；也可以点选后用 ↑↓ 步进，Tab 换段。跨段自动进位 / 借位。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "键盘：选中分钟段",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "B / 档位滚动",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "按键 1–5 切档 · 滚轮步进",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "光标在画面任意位置滚动即可步进；按 1–5 切换五档步长，每档都可以自定义。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "+1 帧",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "1帧",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "5帧",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "10帧",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "1秒",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "2秒",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "按 1：每格 1 帧",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "手不离键盘",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "逐帧后退 / 前进",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "按当前档位快退 / 快进",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "切换档位",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "快捷键可自定义",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "不是套壳。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "是原生播放器。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "macOS 版直接跑在 AVFoundation 与 AppKit 上，Windows 版基于 libmpv 渲染，两端都不经过浏览器内核。拖动、逐帧、缩放都是原生级的手感，标准只有一个：像专业播放器一样跟手。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "ELECTRON / WEBVIEW / 网页套壳",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "解码和渲染受浏览器限制，部分格式放不了，4K 高码率素材吃力",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "拖动和逐帧有延迟，画面跟不上手",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "自带一整个浏览器内核，内存占用高",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "VSHUNT 原生",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "系统硬件解码，4K、HEVC、高码率素材也能流畅播放",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "拖到哪画面跟到哪，逐帧即按即到",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "少一层浏览器内核，更轻量",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "而是把筛片、切分、导出一次跑完的粗剪工具：时间线、字幕、波形对着看，切分即分段；留下的按段设规格导出，删掉的不占硬盘。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "分流只是起点，导出完全自由",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "分流不只决定留不留，还决定以什么规格留：需要后期空间的就源片复制，不涉及重新编码，画质无损，导出速度也极快；只需观看的压到合适的分辨率和码率；只要声音的单独提取音频。每一段都能单独设置规格、一次全部导出，无需像传统剪辑软件那样逐段重复处理。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "按段设规格",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "纯音频提取",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "A–Z 分组",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "规格归档",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "时间线与波形联动",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "Canvas 自绘时间线 + 波形视图，缩放、平移、播放头跟随，字幕语音区域直接标在波形上。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "Cmd + 滚轮缩放",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "快剪面板",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "字幕，两种后端",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "云端识别更准，还能区分说话人；不想配置云端时可以用系统本机识别（macOS 为 Apple Speech，Windows 为系统语音识别），也能导入现成字幕，或接入你自己的识别工具。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "兴趣点 POI",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "批量处理，一次配置",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "同目录多选文件，批量生成代理、批量识别字幕。串行队列、逐项状态，单项失败不拖累整体。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "后台任务",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "进度胶囊",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "参数自由，预设省事",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "分辨率、帧率、码率、硬件加速、元数据都能单独改，还能追加任意 ffmpeg 参数；调好的存成模板，下一段一键套用。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "模板复用",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "命令预览",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "原生该有的细节",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "可自定义快捷键、深浅色外观、5 种界面语言、首次引导与独立教程窗口，长任务全部可以转入后台。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "中 / 英 / 日 / 韩 / 俄",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "字幕可以上云，",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "也可以只留在本机。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "字幕参考可在对话场景下提升筛片效率。云端识别更准更全；不想折腾账号和存储，本地识别也能直接用。两种结果共用同一套字幕工程，随时切换，自动对轴，支持多语言。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "☁ 云端 / 更准更全",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "豆包 ASR",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "识别更准，长素材也稳定；除了文字，还能标出说话人、情绪等信息，多人对话的素材按人筛选更方便。需要自行配置豆包 API Key 与对象存储（OSS / TOS），音频上传到你自己的存储，识别完自动清理。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "准确率更高，适合正式选片",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "说话人、情绪、音量等扩展信息",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "凭证保存在本地配置文件中，不上传到服务器，不存储任何个人信息",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "● 本地 / 零配置",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "系统本机识别",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "不想配置云端时的另一个选择：使用系统语音识别，不需要账号或 API Key，音频不离开本机。macOS 使用 Apple Speech，Windows 使用系统语音识别；首次使用会下载对应语言的语音资源。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "零配置，打开就能用",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "适合隐私敏感的素材",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "只识别文字，不区分说话人",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "已有字幕，",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "或者想用自己的工具？",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "字幕不一定要在 VShunt 里识别，结果都能导进来，和本地、云端识别一样用于选片。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "↧ 导入",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "导入现成字幕",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "手上已经有字幕文件，直接导入 SRT / VTT 或规范 JSON。导入前会先校验，并告诉你这份字幕带了哪些信息（词级时间、说话人等），确认无误再替换。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "SRT / VTT / 规范 JSON",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "导入前校验，有问题会提示修正",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "自动识别字幕携带的信息",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "⇄ 手动",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "手动识别",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "想用 Whisper 或其他识别工具？VShunt 帮你导出音频，并在同目录生成结果模板；用你的工具跑完填回模板，或者直接导入它输出的 SRT / VTT。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "三步：导出音频 → 生成结果 → 导入结果",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "结果模板自动生成",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "任意识别工具都能接入",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "下载，安装，打开。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "解码与编码能力已经打包进 App，不需要 Homebrew，也不需要额外的命令行工具。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "系统",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "macOS 26.0 及以上；Windows 10 / 11",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "芯片",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "macOS 需 Apple Silicon（M1 及以上）；Windows 为 x64",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "依赖",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "无需安装 · 开箱即用",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "安装包",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "macOS：DMG，约 75 MB；Windows：Setup 安装包",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "语言",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "简体中文 / English / 日本語 / 한국어 / Русский",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "macOS 版若提示「无法验证开发者」，到「系统设置 › 隐私与安全性」中点按「仍要打开」；若提示「已损坏，无法打开」，打开「终端.app」，粘贴并回车：",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "。已通过 Apple 公证的版本双击即可打开。Windows 版为按用户安装，无需管理员权限。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "下载安装包",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "macOS 下载 DMG，Windows 下载 Setup 安装包。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "安装",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "macOS 双击打开 DMG，把 VShunt 拖到 Applications；Windows 运行 Setup，按提示完成安装。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "打开并导入视频",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "拖入任意 mp4 / mov，按 X 切分，时间线会自动生成片段。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "试一次本机识别",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "字幕面板 → 识别后端选系统本机识别 → 选择语言 → 开始识别。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "选择下载方式",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "两个平台，",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "同一套分流逻辑。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "VShunt 的体验建立在帧级 seek、波形实时渲染和系统级快捷键上。两端都是原生实现：macOS 版走系统框架，Windows 版基于 libmpv 渲染，都不把界面套进浏览器壳里。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "● 现在可用",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "Swift + SwiftUI + AVFoundation，播放、时间线、波形和快捷键都直接跑在系统框架上。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "macOS 26.0 及以上，Apple Silicon",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "无需安装额外依赖，下载即用",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "源片复制、预设、自定义规格与纯音频，按需分流导出",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "同一套分流逻辑的独立原生实现：Qt 6 + C++20 + QML，播放与渲染基于 libmpv，不依赖浏览器内核。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "Windows 10 / 11（x64）",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "Setup 安装包，按用户安装，无需管理员权限",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "源片复制、预设、自定义规格与纯音频，与 macOS 版一致",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "请选择下载方式",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "优先走 GitHub：发布附件与版本更新同步，最及时。GitHub 无法访问时，再用对象存储备用线路。两者都是安装包直链，点击即开始下载，不跳转发布页。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "推荐 · 更新及时",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "发布附件与当前版本同步，通常优先走这条线路。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "下载",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "备用线路",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "对象存储直链",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "GitHub 无法访问时使用，提供的安装包与当前版本一致。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "版本 1.2.0 · 构建 b7",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "macOS 26.0+ Apple Silicon · Windows 10 / 11（x64）",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "技术规格。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "版本、格式与许可。功能与参数以应用内实际行为为准。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "产品类型",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "原生视频无损剪辑与素材管理工具，不是多轨剪辑软件",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "支持平台",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "macOS 26.0+（Apple Silicon）· Windows 10 / 11（x64）",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "当前版本",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "核心能力",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "帧级切分 · 源片复制 · 无损剪辑 · 按段压缩 · 纯音频提取 · 批量导出 · 分组归档 · 双后端字幕",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "输入格式",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "mp4 / mov 为主，常见格式可打开",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "输出格式",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "原片复制或压缩为 MP4 / MOV；纯音频跟随源音轨（常见 AAC）",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "数据处理",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "本地处理，不上传视频；云端识别仅上传音频至用户自有对象存储",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "安装方式",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "DMG（macOS）；Setup 安装包（Windows）",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "许可",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "应用 GPLv3；内置 ffmpeg 为 GPLv2+ 组件",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "界面语言",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "一些常见问题。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "都放在源视频旁边，方便一起搬移和备份。工程数据在源视频同目录的",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "vshunt-data/&lt;视频名&gt;/",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "：",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "保存切割点、片段命名、分组与导出标记，同目录还有字幕和波形缓存；导出结果默认在源视频同目录的",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "&lt;视频名&gt;/",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "文件夹，按片段名称与时间戳命名，不会混进源素材。每次导出片段或提取音频前都会弹出「导出设置」，可以另选导出位置、决定是否按 A–Z 分组或按导出规格自动建子目录，目录树在导出前就能预览。把视频和这两个目录一起复制，就能在另一台机器上接着剪。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "输入推荐 mp4 / mov，常见格式基本都能打开。不需要压缩的片段直接复制原片；需要压缩时按源视频的编码重新编码（H.264 素材输出 H.264，HEVC 素材输出 HEVC），容器可选 MP4 或 MOV，分辨率、帧率、码率都能自定义，也内置了原分辨率高画质 / 小体积、4K、1080p、720p、480p 六档场景预设，按源分辨率限制不放大；4K 交付在硬件可用时自动走硬编，否则回退软编。纯音频直接复制原音轨，格式跟随源文件，常见为 AAC。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "macOS 把 Applications 中的 VShunt 移到废纸篓；Windows 在「设置 → 应用」中卸载。工程数据跟随视频保存在同目录的",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "，模板与配置分别保存在",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "与",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "，如需彻底清理可一并删除。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "只为好片留空间，",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "不为废片留位置。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "功能",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "安装说明",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "技术规格",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "版本 1.2.0",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "GitHub 主页",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "问题反馈",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "© 2026 VShunt. 保留所有权利。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "滇ICP备2024036276号-3",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "内置 ffmpeg 为 GPLv2+ 组件，许可证随包提供；完整源码与构建脚本见 GitHub Release：github.com/timehijack/VShunt/releases/tag/ffmpeg-8.0.1。",
+    "where": "html",
+    "page": "index.html"
+  },
+  {
+    "key": "切换语言",
+    "where": "attr",
+    "page": "index.html"
+  },
+  {
+    "key": "菜单",
+    "where": "attr",
+    "page": "index.html"
+  },
+  {
+    "key": "高光",
+    "where": "attr",
+    "page": "index.html"
+  },
+  {
+    "key": "花絮",
+    "where": "attr",
+    "page": "index.html"
+  },
+  {
+    "key": "空镜",
+    "where": "attr",
+    "page": "index.html"
+  },
+  {
+    "key": "仅对话",
+    "where": "attr",
+    "page": "index.html"
+  },
+  {
+    "key": "硬件 · VideoToolbox",
+    "where": "attr",
+    "page": "index.html"
+  },
+  {
+    "key": "导出设置弹框示意",
+    "where": "attr",
+    "page": "index.html"
+  },
+  {
+    "key": "26 个分组色板示意",
+    "where": "attr",
+    "page": "index.html"
+  },
+  {
+    "key": "键盘：→ 换到秒段",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "键盘：↓ 每次 +1 秒",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "鼠标：停在分钟段",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "滚轮：每格 1 分钟",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "鼠标：停在厘秒段",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "滚轮：每格 0.01 秒",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "+5 帧",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "+10 帧",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "+1 秒",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "+2 秒",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "1 帧",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "5 帧",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "10 帧",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "1 秒",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "2 秒",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "按 {n}：每格 {step}",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "在画面上滚动 3 格",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "档位决定每格走多远",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "12 Mb/s · 平均码率",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "质量 60 · 恒定质量",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "12 Mb/s · 恒定码率",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "已修改 · 可存为模板",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "已保存到模板",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "片段-{n}",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "已标记{T} · {seg}",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "已废弃 · {seg}",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "待导出 {k} 段 · 废弃 {d} 段",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "双击名称：改成「{name}」。",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "点导出类型：改为 {label}。",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "看完一遍，参数都已定好：点一次导出。",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "跳过",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "保留的片段按各自参数依次导出，废弃的直接跳过。",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "导出中",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "✓ 已导出",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "已导出 {n} 个文件",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "播放审看 {seg}…",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "最后一段不用切：播放中按 ⌘F，标记的就是正在看的这段。",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "X：在 {time} 切分。",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "⌘F：刚看完的这段，按默认标为{T}（源片复制）。",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "⌘D：刚看完的这段，直接废弃。",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "播放 1 遍、回看 0 次、导出 1 次：选片、剪辑、转码参数一次搞定。",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "5 个片段，其中 1 段未导出。",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "原片进入结算：按价值分流。",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "输出 4 种版本，废弃片段未导出。",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "结算完成：保留 6.2 GB，未导出 12.2 GB。",
+    "where": "js",
+    "page": "index.html"
+  },
+  {
+    "key": "更新记录 — VShunt 分流",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "VShunt 分流各版本的更新、改进与修复记录：新增功能、体验改进与问题修复。",
+    "where": "attr",
+    "page": "changelog.html"
+  },
+  {
+    "key": "VShunt 分流",
+    "where": "attr",
+    "page": "changelog.html"
+  },
+  {
+    "key": "VShunt 分流 — 原生视频无损剪辑与素材分流工具",
+    "where": "attr",
+    "page": "changelog.html"
+  },
+  {
+    "key": "· 分流",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "首页",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "更新记录",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "简体中文",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "下载 VShunt",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "VShunt 各版本的更新、改进与修复记录。macOS 与 Windows 同步发布。",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "版本",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "构建 b7 · macOS / Windows",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "查看发布页 ↗",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "新增",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "音频搓擦：拖动时间线、波形或播放头时播放对应位置的磁带式变速音频，支持倒放与变速变调；逐帧、滚轮、快进快退、时间码与方向键步进播放跨过区间的短片段；播放中拖动会暂时暂停并在松手定位后恢复",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "缩放导航：时间线与波形新增悬浮缩放栏、迷你轨道与缩放弹层，支持预设倍率、恢复全景、自适应与定位到播放头",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "固定播放头：放大后可按住播放头固定拖动轨道，时间线与波形同步滚动，两侧播放头保持在各自屏幕位置",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "音频搓擦开关（控制栏音量左侧与设置页），默认开启，状态持久化",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "改进",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "时间线放大后显示随时间间隔变化的刻度与两端继续滚动提示，播放头离屏时不再贴边显示；Windows 播放头竖线改为圆角胶囊",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "波形区域普通滚轮改为按步进档位控制视频步进，Shift + 滚轮平移波形，Ctrl / ⌘ + 滚轮缩放",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "波形缩放与定位按音频实际时长与起点对齐，与说话声对应更精确",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "字幕识别设置「高级选项」排版与交互重做：可点击标题展开，说明与标签对齐；Windows 展开后自动滚动到可见位置",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "缩放弹层始终对齐缩放栏，1× 与放大切换时不再左右抖动（Windows）",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "切换视频或重新打开应用后，播放倍速重置为 1×",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "修复",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "字幕识别默认按静音停顿分句，避免两段对话之间的空白并进同一句；设置页「高级选项」可关闭或调整句尾静音时长（300–5000 ms，默认 800 ms）；云端识别默认启用系统内置敏感词屏蔽",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "倍速播放中暂停后再按空格继续，偶发只有声音、画面与进度停住（macOS）",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "点击中间重置按钮恢复全景后，下一次点击放大偶发无响应（macOS）",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "构建 b6 · macOS / Windows",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "导出后可勾选「删除源文件」清理源片，仅整片导出且包含视频时提供",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "播放倍速新增 1.25× 档位",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "视频信息新增视频码率与音频码率",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "系统菜单补齐「播放」「视图」等菜单项，常用操作可从菜单直达",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "导出完成页与导出进度重新设计，结算明细、节省体积与编码信息更清晰",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "欢迎页、提示条、波形、分组弹框与「规格」菜单统一收敛",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "波形拖拽与滚轮步进更跟手",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "弹层打开时不再误触背后界面，打开弹窗或弹层时主界面按钮不再闪烁（Windows）",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "步进档位菜单不再显示原始文案键；打开视频后系统菜单不再消失（Windows）",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "导出、失败、覆盖、代理浮层显示期间不再响应快捷键与菜单（macOS）",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "构建 b5 · macOS / Windows",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "VShunt 云端字幕识别，无需申请火山账号或配置对象存储",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "导出前统一检查：分辨率、帧率、硬件编码、画质与色彩格式、文件大小与预设可用性，需调整项可就地修改后继续",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "「我的预设」：常用导出配置可保存、编辑、改名、导入导出并设为默认，内置预设可按需显示或隐藏",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "识别设置新增音频质量档位；设置新增「反馈与建议」",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "按钮、输入框、复选框与菜单样式统一，操作层级更清楚",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "片段改名默认从空白开始，输入即替换",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "设置改为独立窗口（macOS）；导出菜单分组更清晰（Windows）",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "播放器顶部或中部部分区域滚动无响应（macOS）",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "弹窗打开后点击穿透到背后编辑区（Windows）",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "导出菜单在窗口边缘定位偏移、显示不完整（Windows）",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "打开导出参数时因检测硬件编码而短暂卡顿（Windows）",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "构建 b4 · macOS / Windows",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "片段列表重新设计：宽度自适应、操作按钮位置固定、删除切点与合并片段前预演结果、头部新增可用时长统计",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "字幕面板重新设计：按状态组织操作，无字幕时直接给出识别、导入、手动识别路径",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "界面配色与层次统一，搜索框与头部按钮去掉多余灰底",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "新增火山引擎配置分步引导与字段对照",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "导出归档点击分组字母色块即可改色；试用到期页下载入口统一走官网",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "构建 b3 · macOS / Windows",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "片段分组：A–Z 26 个分组、彩色字母胶囊，分组颜色与导出目录名可配置",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "导出前确认导出设置，支持按分组导出与按规格归档，并实时预览目录树与文件数",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "规格目录命名与目录名校验，拦截非法字符与 Windows 保留名，跨平台工程互传可用",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "片段列表与快剪面板改为单击跳转、单击名称重命名（macOS）",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "改名、废弃或修改导出设置后片段列表不再跳回顶部；补齐列表与字幕列表删切点入口（Windows）",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "构建 b2 · macOS / Windows",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "时间线与波形支持双指滑动平移、捏合缩放、边缘自动平移与播放跟随；波形显示更清晰，放大不糊",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "时间线下方新增常用操作按钮排；快剪面板重新排版；切点密集时自动收成小刻度",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "导出完成显示节省比例与体积；单段导出不再显示无意义的节省比例",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "视频信息新增色彩空间、位深与文件大小",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "部分手机 / 相机素材逐帧不动",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "连续撤销再重做时偶发闪退（macOS）",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "网络不可用时不再误报检查更新失败",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "重装或切换构建后不再反复弹出钥匙串授权（macOS）",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "构建 b1 · macOS / Windows",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "首个正式版本：无损剪辑（母版源片复制）、按 X 打点即分段、按段分流（源片复制 / 六档场景预设 / 自定义规格 / 仅提取音频 / 废弃）",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "预设与模板、自定义 ffmpeg 参数与导出前命令预览",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "字幕识别：豆包云端识别与系统本机识别（Apple Speech），支持导入 SRT / VTT / JSON",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "批量生成代理与批量识别字幕",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "可自定义快捷键、深浅色外观、五种界面语言",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "只为好片留空间，",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "不为废片留位置。",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "功能",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "工作流",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "安装说明",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "技术规格",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "下载",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "版本 1.2.0",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "Windows 10 / 11（x64）",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "GitHub 主页",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "问题反馈",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "© 2026 VShunt. 保留所有权利。",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "滇ICP备2024036276号-3",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "内置 ffmpeg 为 GPLv2+ 组件，许可证随包提供；完整源码与构建脚本见 GitHub Release：github.com/timehijack/VShunt/releases/tag/ffmpeg-8.0.1。",
+    "where": "html",
+    "page": "changelog.html"
+  },
+  {
+    "key": "切换语言",
+    "where": "attr",
+    "page": "changelog.html"
+  },
+  {
+    "key": "菜单",
+    "where": "attr",
+    "page": "changelog.html"
+  }
+]

@@ -1,47 +1,51 @@
 {
-  "build" : 6,
+  "build" : 7,
   "channel" : "stable",
   "critical" : false,
   "downloads" : [
     {
       "kind" : "oss",
-      "sha256" : "22215299966b9596408931640a33fa01db8a232f1cf0ce7a24818120f661cea9",
-      "size" : 76753283,
-      "url" : "https://vshunt.oss-cn-guangzhou.aliyuncs.com/VShunt-1.1.1-b6-macos-universal.dmg"
+      "sha256" : "e7576ca3c1de6904c94d612d32235a08badc8b063d1c6a1685937e7d87bdc416",
+      "size" : 77623246,
+      "url" : "https://vshunt.oss-cn-guangzhou.aliyuncs.com/VShunt-1.2.0-b7-macos-universal.dmg"
     },
     {
       "kind" : "github",
-      "sha256" : "22215299966b9596408931640a33fa01db8a232f1cf0ce7a24818120f661cea9",
-      "size" : 76753283,
-      "url" : "https://github.com/timehijack/VShunt/releases/download/v1.1.1/VShunt-1.1.1-b6-macos-universal.dmg"
+      "sha256" : "e7576ca3c1de6904c94d612d32235a08badc8b063d1c6a1685937e7d87bdc416",
+      "size" : 77623246,
+      "url" : "https://github.com/timehijack/VShunt/releases/download/v1.2.0/VShunt-1.2.0-b7-macos-universal.dmg"
     }
   ],
   "notes" : {
     "en" : [
-      "This release lets you clean up the source file in one click after exporting, adds 1.25× playback, improves the system menu, and reworks the export progress and completion pages for a cleaner, simpler interface.",
-      "New · Delete source: After exporting, check \"Delete source file\" to quickly clean up the source file",
-      "New · Video info: Adds video and audio bitrate",
-      "New · Playback speed: A new 1.25× option",
-      "UI · System menu: Improved system menu items",
-      "UI · Export progress: Clearer progress and encoder info, with batches easier to read",
-      "UI · Export completion: Redesigned, so results are clear at a glance",
-      "UI · Group picker: Supports clearing groups and is easier to use",
-      "UI · Export settings: One-click access to archive settings"
+      "This release adds audio scrubbing, so dragging the timeline or waveform plays the audio at that position; when zoomed in, you can hold the playhead to drag the track with the timeline and waveform moving in sync, and the floating zoom bar and zoom popover make zooming and navigating the timeline and waveform more intuitive; subtitle recognition now splits on silent pauses by default, keeping the waveform aligned more accurately with speech.",
+      "New · Zoom navigation: Adds zoom controls and a mini track for the timeline and waveform.",
+      "New · Fixed playhead: The timeline and waveform now support holding the playhead to drag the track.",
+      "New · Audio scrubbing: Plays the audio at the corresponding position when dragging the timeline, waveform, or playhead, or adjusting with the wheel, frame stepping, fast-forward/rewind, or timecode; dragging backward plays in reverse, faster dragging raises the pitch, and dragging during playback pauses and resumes on release",
+      "Fix · Subtitle segmentation: Recognition splits on silent pauses by default, avoiding merging the gap between two utterances into one line; Advanced options in Settings let you turn this off or adjust the end-silence duration (300–5000 ms, default 800 ms)",
+      "Fix · Resume after pause at speed: After pausing during speed playback and pressing Space to continue, sometimes only audio played while the picture and progress froze; playback now resumes at the current speed",
+      "Fix · Zoom button: Fixed an issue where, after clicking the middle reset button to restore the full view, the next zoom-in click occasionally did not respond",
+      "UI · Fixed playhead sync: When zoomed in, dragging the timeline or waveform grip, or holding Shift + arrow keys to scroll, scrolls the other track in sync, keeping both playheads at their screen positions and stopping at the edge",
+      "UI · Zoom bar: The timeline zoom bar sits below the track and avoids the time field and volume controls; the waveform zoom bar sits above the waveform and hides when near the playhead",
+      "UI · Timeline zoom: When zoomed in, ticks that adapt to the time interval appear above the track, with continue-scrolling hints at both ends; the playhead no longer sticks to the edge when off-screen",
+      "UI · Waveform wheel: The wheel over the waveform steps the video by the current step level; Shift + wheel pans the waveform, and ⌘ + wheel zooms"
     ],
     "zh-Hans" : [
-      "这一版可导出后一键清理源文件，新增 1.25 倍速播放，优化了系统菜单，并重做了导出进度与完成页，界面更简洁清爽。",
-      "新增功能 · 删除源文件：导出后可通过勾选「删除源文件」，快速清理源文件",
-      "新增功能 · 视频信息：新增视频、音频码率",
-      "新增功能 · 播放倍速：新增 1.25 倍速",
-      "UI · 系统菜单：优化系统菜单项",
-      "UI · 导出进度：进度与编码信息更清晰，批量导出更直观",
-      "UI · 导出完成：重新排版，结果一目了然",
-      "UI · 分组弹框：支持清除分组，更顺手",
-      "UI · 导出设置：一键进入归档设置"
+      "新增音频搓擦，拖动时间线或波形即可听到对应位置的声音；放大后可固定播放头拖动轨道并联动时间线与波形，悬浮缩放栏与缩放弹层让时间线和波形的缩放、定位更直观顺手；字幕识别默认按静音停顿分句，波形与说话声对齐更精确。",
+      "新增 · 缩放导航：新增时间线和波形图的缩放控制和迷你轨道。",
+      "新增 · 固定播放头：时间线和波形图现支持按住播放头进行轨道拖拽。",
+      "新增 · 音频搓擦：拖动时间线、波形、播放头或用滚轮、逐帧、快进快退、时间码调整时播放对应位置的音频；反向拖动倒放、拖得越快音调越高，播放中拖动会暂停并在松手后恢复",
+      "修复 · 字幕分句：识别默认按静音停顿分句，避免两段对话之间的空白并进同一句；设置页「高级选项」可关闭或调整句尾静音时长（300–5000 ms，默认 800 ms）",
+      "修复 · 倍速播放暂停恢复：倍速播放中暂停后再按空格继续，偶发只有声音、画面与进度停住；现会按当前倍速正常续播",
+      "修复 · 缩放按钮：点击中间重置按钮恢复全景后，下一次点击放大偶发无响应的问题已修复",
+      "UI · 固定播放头联动：放大后拖动时间线或波形抓手、或按住 Shift + 方向键滚动时，另一侧轨道同步滚动，两侧播放头保持在各自屏幕位置，到边界停住",
+      "UI · 缩放导航栏：时间线缩放栏位于轨道下方并避让时间框与音量控件；波形缩放栏位于波形上方，靠近播放头时自动隐藏",
+      "UI · 时间线缩放：放大后轨道顶部显示随时间间隔变化的刻度，两端增加继续滚动提示；播放头离屏时不再贴边显示",
+      "UI · 波形滚轮：波形区域滚轮按步进档位控制视频步进，Shift + 滚轮平移波形，⌘ + 滚轮缩放"
     ]
   },
   "platform" : "macos",
-  "publishedAt" : "2026-12-12T03:12:32Z",
+  "publishedAt" : "2026-12-19T05:59:22Z",
   "schema" : 3,
-  "version" : "1.1.1"
+  "version" : "1.2.0"
 }

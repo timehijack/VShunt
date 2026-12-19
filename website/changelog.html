@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>更新记录 — VShunt 分流</title>
+<meta name="description" content="VShunt 分流各版本的更新、改进与修复记录：新增功能、体验改进与问题修复。">
+<meta name="theme-color" content="#0c0c0d">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VShunt 分流">
+<meta property="og:title" content="更新记录 — VShunt 分流">
+<meta property="og:description" content="VShunt 分流各版本的更新、改进与修复记录：新增功能、体验改进与问题修复。">
+<meta property="og:image" content="https://vshunt.com/apple-touch-icon.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="更新记录 — VShunt 分流">
+<meta name="twitter:description" content="VShunt 分流各版本的更新、改进与修复记录：新增功能、体验改进与问题修复。">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="author" content="VShunt">
+<meta name="application-name" content="VShunt">
+<link rel="canonical" href="https://vshunt.com/changelog/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vshunt.com/changelog/">
+<link rel="alternate" hreflang="en" href="https://vshunt.com/en/changelog/">
+<link rel="alternate" hreflang="x-default" href="https://vshunt.com/changelog/">
+<meta property="og:url" content="https://vshunt.com/changelog/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image:alt" content="VShunt 分流 — 原生视频无损剪辑与素材分流工具">
+<meta name="twitter:image" content="https://vshunt.com/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://vshunt.com/changelog/#webpage",
+  "url": "https://vshunt.com/changelog/",
+  "name": "更新记录 — VShunt 分流",
+  "description": "VShunt 分流各版本的更新、改进与修复记录：新增功能、体验改进与问题修复。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-19",
+  "isPartOf": { "@id": "https://vshunt.com/#website" },
+  "publisher": { "@id": "https://vshunt.com/#organization" }
+}
+</script>
+<script>document.documentElement.className += ' js';</script>
+<style>
+  :root{
+    --ink:#0c0c0d;
+    --ink-2:#131314;
+    --ink-3:#19191b;
+    --line:#2a2a2d;
+    --line-soft:#202023;
+    --bone:#f1ece2;
+    --bone-dim:#a8a39a;
+    --bone-faint:#6f6b64;
+    --vermilion:#ff5a2b;
+    --vermilion-deep:#d63f16;
+    --max:1240px;
+    --serif:"Songti SC","Noto Serif SC","Source Han Serif SC",STSong,SimSun,serif;
+    --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    --mono:"SF Mono",ui-monospace,Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--ink);color:var(--bone);
+    font-family:var(--sans);font-size:16px;line-height:1.7;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+    overflow-x:hidden;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:9999;opacity:.055;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  a{color:inherit;text-decoration:none}
+  ::selection{background:var(--vermilion);color:#0c0c0d}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+  .mono{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+
+  /* nav */
+  nav{
+    position:fixed;top:0;left:0;right:0;z-index:1000;
+    display:flex;align-items:center;justify-content:space-between;
+    height:64px;padding:0 28px;
+    background:rgba(12,12,13,.72);backdrop-filter:blur(14px);
+    border-bottom:1px solid transparent;transition:border-color .3s;
+  }
+  nav.scrolled{border-bottom-color:var(--line-soft)}
+  .brand{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:13px;letter-spacing:.18em}
+  .brand .mark{width:22px;height:22px;display:block;flex:none}
+  .navlinks{display:flex;gap:30px;align-items:center}
+  .navlinks a{font-size:13px;color:var(--bone-dim);transition:color .2s}
+  .navlinks a:hover{color:var(--bone)}
+  .navlinks a[aria-current="page"]{color:var(--bone)}
+  .navlinks a.ext{display:inline-flex;align-items:center;gap:6px}
+  .navlinks a.ext svg{opacity:.7}
+  .nav-cta{
+    display:inline-flex;align-items:center;justify-content:center;
+    height:38px;padding:0 16px;border:1px solid var(--line);font-size:13px;line-height:1;
+    transition:background .2s,color .2s,border-color .2s;
+  }
+  .nav-cta:hover{background:var(--bone);color:var(--ink);border-color:var(--bone)}
+  .nav-right{display:flex;align-items:center;gap:12px}
+  .lang{position:relative}
+  .lang summary{
+    list-style:none;display:inline-flex;align-items:center;gap:7px;cursor:pointer;
+    height:38px;padding:0 11px;border:1px solid var(--line);font-size:12px;line-height:1;color:var(--bone-dim);
+    transition:color .2s,border-color .2s;
+  }
+  .lang summary::-webkit-details-marker{display:none}
+  .lang summary::after{
+    content:"";flex:none;margin-left:2px;opacity:.7;
+    border-left:4px solid transparent;border-right:4px solid transparent;border-top:5px solid currentColor;
+    transition:transform .2s;
+  }
+  .lang[open] summary::after{transform:rotate(180deg)}
+  .lang summary:hover,.lang[open] summary{color:var(--bone);border-color:var(--bone-faint)}
+  .lang summary svg{flex:none;opacity:.85}
+  .lang-code{display:none;font-family:var(--mono);font-size:11px;letter-spacing:.08em}
+  .lang-list{
+    position:absolute;top:calc(100% + 8px);right:0;z-index:1002;
+    min-width:168px;margin:0;padding:6px 0;list-style:none;
+    background:var(--ink-2);border:1px solid var(--line);
+  }
+  .lang-list a{
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding:9px 14px;font-size:13px;color:var(--bone-dim);white-space:nowrap;
+  }
+  .lang-list a:hover{background:var(--ink-3);color:var(--bone)}
+  .lang-list a[aria-current="true"]{color:var(--vermilion)}
+  .lang-list .code{font-family:var(--mono);font-size:10px;letter-spacing:.14em;opacity:.7}
+  .nav-toggle{display:none;width:36px;height:36px;margin-left:12px;padding:0;border:1px solid var(--line);background:none;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+  .nav-toggle span{display:block;width:16px;height:1px;background:var(--bone);transition:transform .25s}
+  nav.open .nav-toggle span:first-child{transform:translateY(3px) rotate(45deg)}
+  nav.open .nav-toggle span:last-child{transform:translateY(-3px) rotate(-45deg)}
+  @media(max-width:880px){
+    nav{padding:0 20px;gap:12px}
+    .brand{letter-spacing:.1em;white-space:nowrap}
+    .nav-right{margin-left:auto;gap:8px}
+    .nav-cta{height:36px;padding:0 12px;font-size:12px;white-space:nowrap}
+    .lang summary{height:36px;padding:0 9px}
+    .lang-cur{display:none}
+    .lang-code{display:inline}
+    .nav-toggle{display:flex;margin-left:0;flex:none}
+    .navlinks{position:fixed;top:64px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:8px 0 16px;background:var(--ink);border-bottom:1px solid var(--line-soft);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility .2s}
+    .navlinks a{padding:14px 20px;font-size:15px;border-top:1px solid var(--line-soft)}
+    .navlinks a:first-child{border-top:0}
+    nav.open .navlinks{opacity:1;visibility:visible;transform:none}
+  }
+  @media(max-width:520px){
+    nav{padding:0 16px;gap:10px}
+    .brand{letter-spacing:.06em}
+    .nav-right{gap:6px}
+    .lang summary{padding:0 8px;gap:6px}
+    .nav-cta{padding:0 10px}
+    html:not([lang="zh-CN"]) .brand-sub{display:none}
+    html:not([lang="zh-CN"]) .nav-cta{font-size:11px}
+  }
+  @media(max-width:400px){
+    nav{padding:0 12px;gap:6px}
+    .nav-right{gap:4px}
+    .lang summary{padding:0 7px;gap:5px}
+    .nav-cta{padding:0 8px;font-size:11px}
+  }
+
+  /* page */
+  .page{padding:132px 0 80px}
+  .page-head{max-width:860px}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    font-family:var(--mono);font-size:12px;letter-spacing:.16em;color:var(--vermilion);text-transform:uppercase;
+  }
+  .eyebrow .dot{width:6px;height:6px;background:var(--vermilion);border-radius:50%}
+  h1{font-family:var(--serif);font-size:clamp(38px,6vw,68px);line-height:1.1;margin:16px 0 18px;font-weight:600;letter-spacing:-.01em}
+  .lede{margin:0;color:var(--bone-dim);font-size:16px;max-width:640px}
+  .releases{margin-top:56px;border-top:1px solid var(--line)}
+  .release{display:grid;grid-template-columns:220px 1fr;gap:44px;padding:46px 0;border-bottom:1px solid var(--line)}
+  .ver{font-family:var(--serif);font-size:32px;line-height:1.1;margin:0 0 10px;font-weight:600}
+  .ver-label{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--bone-faint);text-transform:uppercase;margin-bottom:6px;font-weight:400}
+  .ver-date{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--bone-dim);margin:0 0 6px}
+  .ver-build{font-size:12px;color:var(--bone-faint);margin:0 0 16px}
+  .ver-link{
+    display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--bone-dim);
+    border-bottom:1px solid var(--line);padding-bottom:2px;transition:color .2s,border-color .2s;
+  }
+  .ver-link:hover{color:var(--bone);border-color:var(--bone)}
+  .rel-sec{margin-bottom:24px}
+  .rel-sec:last-child{margin-bottom:0}
+  .rel-sec h3{
+    font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--vermilion);margin:0 0 12px;font-weight:400;
+  }
+  .rel-sec ul{margin:0;padding:0;list-style:none}
+  .rel-sec li{position:relative;padding-left:18px;color:var(--bone-dim);font-size:14px;line-height:1.78;margin-bottom:8px}
+  .rel-sec li:last-child{margin-bottom:0}
+  .rel-sec li::before{content:"";position:absolute;left:0;top:10px;width:5px;height:5px;background:var(--bone-faint)}
+  @media(max-width:880px){
+    .page{padding:112px 0 60px}
+    .release{grid-template-columns:1fr;gap:20px;padding:36px 0}
+    .releases{margin-top:40px}
+  }
+  @media(max-width:520px){
+    .wrap{padding:0 20px}
+    .rel-sec li{font-size:13.5px}
+  }
+
+  /* footer */
+  footer{padding:64px 0 44px;background:#09090a}
+  .foot-grid{display:grid;grid-template-columns:1.4fr .6fr .6fr .6fr;gap:40px;margin-bottom:52px}
+  .foot-brand{font-family:var(--serif);font-size:30px;line-height:1.2}
+  .foot-brand span{color:var(--vermilion)}
+  .foot-col h4{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--bone-faint);margin:0 0 14px;font-weight:400}
+  .foot-col a,.foot-col p{display:block;font-size:13px;color:var(--bone-dim);margin:0 0 9px}
+  .foot-col a:hover{color:var(--bone)}
+  .legal{border-top:1px solid var(--line-soft);padding-top:24px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--bone-faint);font-size:12px}
+  .legal a{color:var(--bone-dim);text-decoration:none;border-bottom:1px solid var(--line-soft);margin-left:8px}
+  .legal a:hover{color:var(--bone)}
+  @media(max-width:760px){.foot-grid{grid-template-columns:1fr;gap:28px}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <a class="brand" href="/"><img class="mark" src="apple-touch-icon.png" alt="" width="22" height="22"><span class="brand-text">VShunt<span class="brand-sub"> · 分流</span></span></a>
+  <div class="navlinks" id="navLinks">
+    <a href="/">首页</a>
+    <a href="/changelog/" aria-current="page">更新记录</a>
+    <a class="ext" href="https://github.com/timehijack/VShunt" target="_blank" rel="noopener">GitHub
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 4h6v6M20 4l-8 8M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+    </a>
+  </div>
+  <div class="nav-right">
+    <!-- i18n:switcher:start -->
+    <details class="lang" id="langSwitch">
+      <summary aria-label="切换语言">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg>
+        <span class="lang-cur">简体中文</span>
+        <span class="lang-code">ZH</span>
+      </summary>
+      <ul class="lang-list">
+        <li><a href="/changelog/" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文<span class="code">ZH</span></a></li>
+        <li><a href="/en/changelog/" hreflang="en" lang="en">English<span class="code">EN</span></a></li>
+      </ul>
+    </details>
+    <!-- i18n:switcher:end -->
+    <a class="nav-cta" href="/#download">下载 VShunt</a>
+  </div>
+  <button type="button" class="nav-toggle" id="navToggle" aria-label="菜单" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+</nav>
+
+<main class="page">
+  <div class="wrap">
+    <div class="page-head">
+      <div class="eyebrow mono"><span class="dot"></span>CHANGELOG / RELEASES</div>
+      <h1>更新记录</h1>
+      <p class="lede">VShunt 各版本的更新、改进与修复记录。macOS 与 Windows 同步发布。</p>
+    </div>
+
+    <div class="releases">
+
+      <article class="release">
+        <div class="release-meta">
+          <div class="ver"><span class="ver-label">版本</span>1.2.0</div>
+          <p class="ver-date">2026-12-19</p>
+          <p class="ver-build">构建 b7 · macOS / Windows</p>
+          <a class="ver-link" href="https://github.com/timehijack/VShunt/releases/tag/v1.2.0" target="_blank" rel="noopener">查看发布页 ↗</a>
+        </div>
+        <div class="release-body">
+          <div class="rel-sec">
+            <h3>新增</h3>
+            <ul>
+              <li>音频搓擦：拖动时间线、波形或播放头时播放对应位置的磁带式变速音频，支持倒放与变速变调；逐帧、滚轮、快进快退、时间码与方向键步进播放跨过区间的短片段；播放中拖动会暂时暂停并在松手定位后恢复</li>
+              <li>缩放导航：时间线与波形新增悬浮缩放栏、迷你轨道与缩放弹层，支持预设倍率、恢复全景、自适应与定位到播放头</li>
+              <li>固定播放头：放大后可按住播放头固定拖动轨道，时间线与波形同步滚动，两侧播放头保持在各自屏幕位置</li>
+              <li>音频搓擦开关（控制栏音量左侧与设置页），默认开启，状态持久化</li>
+            </ul>
+          </div>
+          <div class="rel-sec">
+            <h3>改进</h3>
+            <ul>
+              <li>时间线放大后显示随时间间隔变化的刻度与两端继续滚动提示，播放头离屏时不再贴边显示；Windows 播放头竖线改为圆角胶囊</li>
+              <li>波形区域普通滚轮改为按步进档位控制视频步进，Shift + 滚轮平移波形，Ctrl / ⌘ + 滚轮缩放</li>
+              <li>波形缩放与定位按音频实际时长与起点对齐，与说话声对应更精确</li>
+              <li>字幕识别设置「高级选项」排版与交互重做：可点击标题展开，说明与标签对齐；Windows 展开后自动滚动到可见位置</li>
+              <li>缩放弹层始终对齐缩放栏，1× 与放大切换时不再左右抖动（Windows）</li>
+              <li>切换视频或重新打开应用后，播放倍速重置为 1×</li>
+            </ul>
+          </div>
+          <div class="rel-sec">
+            <h3>修复</h3>
+            <ul>
+              <li>字幕识别默认按静音停顿分句，避免两段对话之间的空白并进同一句；设置页「高级选项」可关闭或调整句尾静音时长（300–5000 ms，默认 800 ms）；云端识别默认启用系统内置敏感词屏蔽</li>
+              <li>倍速播放中暂停后再按空格继续，偶发只有声音、画面与进度停住（macOS）</li>
+              <li>点击中间重置按钮恢复全景后，下一次点击放大偶发无响应（macOS）</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="release">
+        <div class="release-meta">
+          <div class="ver"><span class="ver-label">版本</span>1.1.1</div>
+          <p class="ver-date">2026-12-12</p>
+          <p class="ver-build">构建 b6 · macOS / Windows</p>
+          <a class="ver-link" href="https://github.com/timehijack/VShunt/releases/tag/v1.1.1" target="_blank" rel="noopener">查看发布页 ↗</a>
+        </div>
+        <div class="release-body">
+          <div class="rel-sec">
+            <h3>新增</h3>
+            <ul>
+              <li>导出后可勾选「删除源文件」清理源片，仅整片导出且包含视频时提供</li>
+              <li>播放倍速新增 1.25× 档位</li>
+              <li>视频信息新增视频码率与音频码率</li>
+              <li>系统菜单补齐「播放」「视图」等菜单项，常用操作可从菜单直达</li>
+            </ul>
+          </div>
+          <div class="rel-sec">
+            <h3>改进</h3>
+            <ul>
+              <li>导出完成页与导出进度重新设计，结算明细、节省体积与编码信息更清晰</li>
+              <li>欢迎页、提示条、波形、分组弹框与「规格」菜单统一收敛</li>
+              <li>波形拖拽与滚轮步进更跟手</li>
+            </ul>
+          </div>
+          <div class="rel-sec">
+            <h3>修复</h3>
+            <ul>
+              <li>弹层打开时不再误触背后界面，打开弹窗或弹层时主界面按钮不再闪烁（Windows）</li>
+              <li>步进档位菜单不再显示原始文案键；打开视频后系统菜单不再消失（Windows）</li>
+              <li>导出、失败、覆盖、代理浮层显示期间不再响应快捷键与菜单（macOS）</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="release">
+        <div class="release-meta">
+          <div class="ver"><span class="ver-label">版本</span>1.1.0</div>
+          <p class="ver-date">2026-12-09</p>
+          <p class="ver-build">构建 b5 · macOS / Windows</p>
+          <a class="ver-link" href="https://github.com/timehijack/VShunt/releases/tag/v1.1.0" target="_blank" rel="noopener">查看发布页 ↗</a>
+        </div>
+        <div class="release-body">
+          <div class="rel-sec">
+            <h3>新增</h3>
+            <ul>
+              <li>VShunt 云端字幕识别，无需申请火山账号或配置对象存储</li>
+              <li>导出前统一检查：分辨率、帧率、硬件编码、画质与色彩格式、文件大小与预设可用性，需调整项可就地修改后继续</li>
+              <li>「我的预设」：常用导出配置可保存、编辑、改名、导入导出并设为默认，内置预设可按需显示或隐藏</li>
+              <li>识别设置新增音频质量档位；设置新增「反馈与建议」</li>
+            </ul>
+          </div>
+          <div class="rel-sec">
+            <h3>改进</h3>
+            <ul>
+              <li>按钮、输入框、复选框与菜单样式统一，操作层级更清楚</li>
+              <li>片段改名默认从空白开始，输入即替换</li>
+              <li>设置改为独立窗口（macOS）；导出菜单分组更清晰（Windows）</li>
+            </ul>
+          </div>
+          <div class="rel-sec">
+            <h3>修复</h3>
+            <ul>
+              <li>播放器顶部或中部部分区域滚动无响应（macOS）</li>
+              <li>弹窗打开后点击穿透到背后编辑区（Windows）</li>
+              <li>导出菜单在窗口边缘定位偏移、显示不完整（Windows）</li>
+              <li>打开导出参数时因检测硬件编码而短暂卡顿（Windows）</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="release">
+        <div class="release-meta">
+          <div class="ver"><span class="ver-label">版本</span>1.0.3</div>
+          <p class="ver-date">2026-11-27</p>
+          <p class="ver-build">构建 b4 · macOS / Windows</p>
+          <a class="ver-link" href="https://github.com/timehijack/VShunt/releases/tag/v1.0.3" target="_blank" rel="noopener">查看发布页 ↗</a>
+        </div>
+        <div class="release-body">
+          <div class="rel-sec">
+            <h3>改进</h3>
+            <ul>
+              <li>片段列表重新设计：宽度自适应、操作按钮位置固定、删除切点与合并片段前预演结果、头部新增可用时长统计</li>
+              <li>字幕面板重新设计：按状态组织操作，无字幕时直接给出识别、导入、手动识别路径</li>
+              <li>界面配色与层次统一，搜索框与头部按钮去掉多余灰底</li>
+              <li>新增火山引擎配置分步引导与字段对照</li>
+              <li>导出归档点击分组字母色块即可改色；试用到期页下载入口统一走官网</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="release">
+        <div class="release-meta">
+          <div class="ver"><span class="ver-label">版本</span>1.0.2</div>
+          <p class="ver-date">2026-11-25</p>
+          <p class="ver-build">构建 b3 · macOS / Windows</p>
+          <a class="ver-link" href="https://github.com/timehijack/VShunt/releases/tag/v1.0.2" target="_blank" rel="noopener">查看发布页 ↗</a>
+        </div>
+        <div class="release-body">
+          <div class="rel-sec">
+            <h3>新增</h3>
+            <ul>
+              <li>片段分组：A–Z 26 个分组、彩色字母胶囊，分组颜色与导出目录名可配置</li>
+              <li>导出前确认导出设置，支持按分组导出与按规格归档，并实时预览目录树与文件数</li>
+            </ul>
+          </div>
+          <div class="rel-sec">
+            <h3>改进</h3>
+            <ul>
+              <li>规格目录命名与目录名校验，拦截非法字符与 Windows 保留名，跨平台工程互传可用</li>
+              <li>片段列表与快剪面板改为单击跳转、单击名称重命名（macOS）</li>
+            </ul>
+          </div>
+          <div class="rel-sec">
+            <h3>修复</h3>
+            <ul>
+              <li>改名、废弃或修改导出设置后片段列表不再跳回顶部；补齐列表与字幕列表删切点入口（Windows）</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="release">
+        <div class="release-meta">
+          <div class="ver"><span class="ver-label">版本</span>1.0.1</div>
+          <p class="ver-date">2026-11-24</p>
+          <p class="ver-build">构建 b2 · macOS / Windows</p>
+          <a class="ver-link" href="https://github.com/timehijack/VShunt/releases/tag/v1.0.1" target="_blank" rel="noopener">查看发布页 ↗</a>
+        </div>
+        <div class="release-body">
+          <div class="rel-sec">
+            <h3>改进</h3>
+            <ul>
+              <li>时间线与波形支持双指滑动平移、捏合缩放、边缘自动平移与播放跟随；波形显示更清晰，放大不糊</li>
+              <li>时间线下方新增常用操作按钮排；快剪面板重新排版；切点密集时自动收成小刻度</li>
+              <li>导出完成显示节省比例与体积；单段导出不再显示无意义的节省比例</li>
+              <li>视频信息新增色彩空间、位深与文件大小</li>
+            </ul>
+          </div>
+          <div class="rel-sec">
+            <h3>修复</h3>
+            <ul>
+              <li>部分手机 / 相机素材逐帧不动</li>
+              <li>连续撤销再重做时偶发闪退（macOS）</li>
+              <li>网络不可用时不再误报检查更新失败</li>
+              <li>重装或切换构建后不再反复弹出钥匙串授权（macOS）</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="release">
+        <div class="release-meta">
+          <div class="ver"><span class="ver-label">版本</span>1.0.0</div>
+          <p class="ver-date">2026-11-18</p>
+          <p class="ver-build">构建 b1 · macOS / Windows</p>
+          <a class="ver-link" href="https://github.com/timehijack/VShunt/releases/tag/v1.0.0" target="_blank" rel="noopener">查看发布页 ↗</a>
+        </div>
+        <div class="release-body">
+          <div class="rel-sec">
+            <h3>新增</h3>
+            <ul>
+              <li>首个正式版本：无损剪辑（母版源片复制）、按 X 打点即分段、按段分流（源片复制 / 六档场景预设 / 自定义规格 / 仅提取音频 / 废弃）</li>
+              <li>预设与模板、自定义 ffmpeg 参数与导出前命令预览</li>
+              <li>字幕识别：豆包云端识别与系统本机识别（Apple Speech），支持导入 SRT / VTT / JSON</li>
+              <li>批量生成代理与批量识别字幕</li>
+              <li>可自定义快捷键、深浅色外观、五种界面语言</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">VShunt<span>.</span><br>只为好片留空间，<br>不为废片留位置。</div>
+      </div>
+      <div class="foot-col">
+        <h4>PRODUCT</h4>
+        <a href="/#features">功能</a>
+        <a href="/#workflow">工作流</a>
+        <a href="/#install">安装说明</a>
+        <a href="/#specs">技术规格</a>
+        <a href="/#download">下载</a>
+      </div>
+      <div class="foot-col">
+        <h4>DETAILS</h4>
+        <p>版本 1.2.0</p>
+        <p>macOS 26.0+ · Apple Silicon</p>
+        <p>Windows 10 / 11（x64）</p>
+      </div>
+      <div class="foot-col">
+        <h4>LINKS</h4>
+        <a href="https://github.com/timehijack/VShunt" target="_blank" rel="noopener">GitHub 主页</a>
+        <a href="/changelog/">更新记录</a>
+        <a href="https://github.com/timehijack/VShunt/issues" target="_blank" rel="noopener">问题反馈</a>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2026 VShunt. 保留所有权利。<a class="icp" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">滇ICP备2024036276号-3</a></span>
+      <span>内置 ffmpeg 为 GPLv2+ 组件，许可证随包提供；完整源码与构建脚本见 GitHub Release：github.com/timehijack/VShunt/releases/tag/ffmpeg-8.0.1。</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  var nav = document.getElementById('nav');
+  var navToggle = document.getElementById('navToggle');
+  function setNavOpen(open){
+    nav.classList.toggle('open', open);
+    navToggle.setAttribute('aria-expanded', String(open));
+  }
+  navToggle.addEventListener('click', function(){ setNavOpen(!nav.classList.contains('open')); });
+  document.querySelectorAll('#navLinks a').forEach(function(a){
+    a.addEventListener('click', function(){ setNavOpen(false); });
+  });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') setNavOpen(false); });
+  document.addEventListener('scroll', function(){
+    nav.classList.toggle('scrolled', document.documentElement.scrollTop > 8);
+  }, {passive:true});
+</script>
+<script src="/lang-detect.js" defer></script>
+</body>
+</html>
