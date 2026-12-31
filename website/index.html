@@ -73,7 +73,7 @@
       "mainEntity": {"@id": "https://vshunt.com/#software"},
       "keywords": "视频无损剪辑,不重新编码,视频压缩,素材管理,批量导出,提取音频,节省硬盘空间,ffmpeg 图形界面,字幕识别,分组归档,macOS 视频工具,Windows 视频工具",
       "datePublished": "2026-11-01",
-      "dateModified": "2026-12-19",
+      "dateModified": "2026-12-31",
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://vshunt.com/apple-touch-icon.png",
@@ -91,7 +91,7 @@
       "applicationSubCategory": "视频无损剪辑与素材分流工具",
       "keywords": "视频无损剪辑,不重新编码,源片复制,视频压缩,素材分流,批量导出,提取音频,代理文件,字幕识别,导出模板,分组归档,ffmpeg 图形界面,节省硬盘空间",
       "operatingSystem": "macOS 26.0 及以上（Apple Silicon）；Windows 10 / 11（x64）",
-      "softwareVersion": "1.2.0",
+      "softwareVersion": "1.2.1",
       "softwareRequirements": "macOS 26.0 及以上且为 Apple Silicon；Windows 10 / 11 x64。解码与编码能力已打包进应用，无需安装额外依赖。",
       "processorRequirements": "Apple Silicon（macOS）；x64（Windows）",
       "featureList": [
@@ -99,17 +99,20 @@
         "源片复制：直接复制原片数据，不重新编码，画质无损",
         "按段压缩：六档预设或自定义分辨率、帧率、码率，分辨率不放大",
         "纯音频提取：只复制原音轨，不重新编码",
+        "多格式输入：支持 mkv、avi、flv、webm、ts 等格式，系统无法直接播放时无损转封装为播放源",
+        "自定义导出文件名：可按需追加时间码、片段起始时间与序号",
         "批量导出：时间线上所有片段按各自规格一次导出",
         "分组归档：A–Z 分组自动建同名文件夹，再按导出规格建子目录",
         "双后端字幕：豆包云端 ASR 与系统本机识别共用同一套字幕工程",
         "批量代理：为高码率素材批量生成轻量替代文件",
         "导出模板：保存编码参数组合，可为片段一键套用",
+        "存储与缓存：按视频查看并清理项目数据、缓存与临时文件",
         "原生实现：macOS 走 AVFoundation，Windows 基于 libmpv，不套浏览器内核"
       ],
       "downloadUrl": "https://github.com/timehijack/VShunt/releases",
       "installUrl": "https://github.com/timehijack/VShunt/releases",
       "softwareHelp": "https://github.com/timehijack/VShunt/issues",
-      "releaseNotes": "https://github.com/timehijack/VShunt/releases/tag/v1.2.0",
+      "releaseNotes": "https://github.com/timehijack/VShunt/releases/tag/v1.2.1",
       "screenshot": "https://vshunt.com/apple-touch-icon.png",
       "license": "https://www.gnu.org/licenses/gpl-3.0.html",
       "isAccessibleForFree": true,
@@ -124,7 +127,7 @@
       "publisher": {"@id": "https://vshunt.com/#organization"},
       "inLanguage": "zh-CN",
       "datePublished": "2026-11-01",
-      "dateModified": "2026-12-19"
+      "dateModified": "2026-12-31"
     },
     {
       "@type": "FAQPage",
@@ -185,7 +188,7 @@
           "name": "工程文件和导出结果保存在哪里？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "都放在源视频旁边，方便一起搬移和备份。工程数据在源视频同目录的 vshunt-data/视频名/ 下：project.json 保存切割点、片段命名、分组与导出标记，同目录还有字幕和波形缓存；导出结果默认在源视频同目录的 视频名/ 文件夹，按片段名称与时间戳命名。导出前可另选位置、按 A–Z 分组或按导出规格自动建子目录，目录树在导出前就能预览。"
+            "text": "都放在源视频旁边，方便一起搬移和备份。工程数据在源视频同目录的 vshunt-data/<文件名>-<扩展名>/ 下，按完整文件名隔离保存：project.json 保存切割点、片段命名、分组与导出标记，同目录还有字幕、波形与缓存；导出结果默认在源视频同目录的 <文件名>-<扩展名>/ 文件夹，按片段名称与自定义文件名规则命名。导出前可另选位置、按 A–Z 分组或按导出规格自动建子目录，目录树在导出前就能预览；设置中的「存储与缓存」可按视频查看并清理项目数据、缓存与临时文件。"
           }
         },
         {
@@ -209,7 +212,7 @@
           "name": "支持哪些输入和输出格式？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "输入推荐 mp4 / mov，常见格式基本都能打开。不需要压缩的片段直接复制原片；需要压缩时按源视频的编码重新编码（H.264 素材输出 H.264，HEVC 素材输出 HEVC），容器可选 MP4 或 MOV，分辨率、帧率、码率都能自定义，也内置原分辨率高画质 / 小体积、4K、1080p、720p、480p 六档场景预设，按源分辨率限制不放大；纯音频直接复制原音轨，格式跟随源文件，常见为 AAC。"
+            "text": "输入支持 mp4 / mov / mkv / avi / flv / webm / ts / m2ts / mpg / 3gp / qt 等常见格式；系统无法直接播放的格式会在确认后无损准备播放源，只转换封装、不重新编码，音轨不兼容时只转换音轨。不需要压缩的片段直接复制原片；需要压缩时按源视频的编码重新编码（H.264 素材输出 H.264，HEVC 素材输出 HEVC），容器可选 MP4 或 MOV，分辨率、帧率、码率都能自定义，也内置原分辨率高画质 / 小体积、4K、1080p、720p、480p 六档场景预设，按源分辨率限制不放大；纯音频直接复制原音轨，格式跟随源文件，常见为 AAC。"
           }
         },
         {
@@ -1571,14 +1574,14 @@
       <article class="card reveal">
         <span class="num">F.01</span>
         <h3>分流只是起点，导出完全自由</h3>
-        <p>分流不只决定留不留，还决定以什么规格留：需要后期空间的就源片复制，不涉及重新编码，画质无损，导出速度也极快；只需观看的压到合适的分辨率和码率；只要声音的单独提取音频。每一段都能单独设置规格、一次全部导出，无需像传统剪辑软件那样逐段重复处理。</p>
-        <div class="tags"><span class="tag">源片复制</span><span class="tag">按段设规格</span><span class="tag">纯音频提取</span><span class="tag">A–Z 分组</span><span class="tag">规格归档</span></div>
+        <p>分流不只决定留不留，还决定以什么规格留：需要后期空间的就源片复制，不涉及重新编码，画质无损，导出速度也极快；只需观看的压到合适的分辨率和码率；只要声音的单独提取音频。每一段都能单独设置规格、一次全部导出，无需像传统剪辑软件那样逐段重复处理；导出设置还能自定义文件名，按需追加时间码、片段起始时间与序号。</p>
+        <div class="tags"><span class="tag">源片复制</span><span class="tag">按段设规格</span><span class="tag">纯音频提取</span><span class="tag">自定义文件名</span><span class="tag">A–Z 分组</span><span class="tag">规格归档</span></div>
       </article>
       <article class="card reveal">
         <span class="num">F.02</span>
         <h3>时间线与波形联动</h3>
-        <p>Canvas 自绘时间线 + 波形视图，缩放、平移、播放头跟随，字幕语音区域直接标在波形上。</p>
-        <div class="tags"><span class="tag">Cmd + 滚轮缩放</span><span class="tag">快剪面板</span></div>
+        <p>Canvas 自绘时间线 + 波形视图，缩放、平移、播放头跟随，字幕语音区域直接标在波形上；放大后拖住固定播放头抓手可原地连续拖拽，高倍缩放与触控板滚动时画面持续跟手。</p>
+        <div class="tags"><span class="tag">Cmd + 滚轮缩放</span><span class="tag">固定播放头</span><span class="tag">快剪面板</span></div>
       </article>
       <article class="card reveal">
         <span class="num">F.03</span>
@@ -1601,8 +1604,8 @@
       <article class="card reveal">
         <span class="num">F.06</span>
         <h3>原生该有的细节</h3>
-        <p>可自定义快捷键、深浅色外观、5 种界面语言、首次引导与独立教程窗口，长任务全部可以转入后台。</p>
-        <div class="tags"><span class="tag">中 / 英 / 日 / 韩 / 俄</span></div>
+        <p>除 mp4 / mov 外还支持 mkv / avi / flv / webm / ts 等常见格式，系统无法直接播放的格式确认后无损准备播放源；可自定义快捷键、深浅色外观、5 种界面语言、首次引导与独立教程窗口，长任务全部可以转入后台；设置内「存储与缓存」可按视频查看并清理项目数据、缓存与临时文件。</p>
+        <div class="tags"><span class="tag">更多格式</span><span class="tag">存储与缓存</span><span class="tag">中 / 英 / 日 / 韩 / 俄</span></div>
       </article>
     </div>
   </div>
@@ -1702,7 +1705,7 @@
         <ol class="ol">
           <li><strong>下载安装包</strong>macOS 下载 DMG，Windows 下载 Setup 安装包。</li>
           <li><strong>安装</strong>macOS 双击打开 DMG，把 VShunt 拖到 Applications；Windows 运行 Setup，按提示完成安装。</li>
-          <li><strong>打开并导入视频</strong>拖入任意 mp4 / mov，按 X 切分，时间线会自动生成片段。</li>
+          <li><strong>打开并导入视频</strong>拖入任意 mp4 / mov（也支持 mkv、avi、flv、webm 等常见格式），按 X 切分，时间线会自动生成片段。</li>
           <li><strong>试一次本机识别</strong>字幕面板 → 识别后端选系统本机识别 → 选择语言 → 开始识别。</li>
         </ol>
         <div style="margin-top:26px">
@@ -1760,7 +1763,7 @@
     <div class="dl-hub reveal" id="download">
       <div class="dl-hub-head">
         <div>
-          <div class="mono" style="color:var(--vermilion)">DOWNLOAD / v1.2.0</div>
+          <div class="mono" style="color:var(--vermilion)">DOWNLOAD / v1.2.1</div>
           <h3>请选择下载方式</h3>
         </div>
         <p>优先走 GitHub：发布附件与版本更新同步，最及时。GitHub 无法访问时，再用对象存储备用线路。两者都是安装包直链，点击即开始下载，不跳转发布页。</p>
@@ -1771,14 +1774,14 @@
           <h4>GitHub Releases</h4>
           <p>发布附件与当前版本同步，通常优先走这条线路。</p>
           <div class="dl-links">
-            <a class="dl-link" href="https://github.com/timehijack/VShunt/releases/download/v1.2.0/VShunt-1.2.0-b7-macos-universal.dmg">
+            <a class="dl-link" href="https://github.com/timehijack/VShunt/releases/download/v1.2.1/VShunt-1.2.1-b8-macos-universal.dmg">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.7 12.9c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.9-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.9-3-.9-1.5 0-3 1-3.8 2.4-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.3 3 2.3 1.2 0 1.6-.8 3.1-.8 1.4 0 1.8.8 3 .8 1.3 0 2.1-1.1 2.9-2.2.9-1.3 1.3-2.5 1.3-2.6-.1 0-2.8-1.1-2.8-3.8zM14.5 5.9c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.8 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.8-1.3z"/></svg>
               <span class="dl-os"><b>macOS</b><span>DMG · Apple Silicon</span></span>
               <span class="dl-go">下载
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>
               </span>
             </a>
-            <a class="dl-link" href="https://github.com/timehijack/VShunt/releases/download/v1.2.0/VShunt-1.2.0-b7-windows-x64.exe">
+            <a class="dl-link" href="https://github.com/timehijack/VShunt/releases/download/v1.2.1/VShunt-1.2.1-b8-windows-x64.exe">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.6l7.4-1v7H3v-6zm8.4-1.1L21 3v8.6h-9.6V4.5zM3 12.6h7.4v7L3 18.4v-5.8zm8.4 0H21V21l-9.6-1.4v-7z"/></svg>
               <span class="dl-os"><b>Windows</b><span>Setup · x64</span></span>
               <span class="dl-go">下载
@@ -1792,14 +1795,14 @@
           <h4>对象存储直链</h4>
           <p>GitHub 无法访问时使用，提供的安装包与当前版本一致。</p>
           <div class="dl-links">
-            <a class="dl-link" href="https://vshunt.oss-cn-guangzhou.aliyuncs.com/VShunt-1.2.0-b7-macos-universal.dmg">
+            <a class="dl-link" href="https://vshunt.oss-cn-guangzhou.aliyuncs.com/VShunt-1.2.1-b8-macos-universal.dmg">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.7 12.9c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.9-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.9-3-.9-1.5 0-3 1-3.8 2.4-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.3 3 2.3 1.2 0 1.6-.8 3.1-.8 1.4 0 1.8.8 3 .8 1.3 0 2.1-1.1 2.9-2.2.9-1.3 1.3-2.5 1.3-2.6-.1 0-2.8-1.1-2.8-3.8zM14.5 5.9c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.8 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.8-1.3z"/></svg>
               <span class="dl-os"><b>macOS</b><span>DMG · Apple Silicon</span></span>
               <span class="dl-go">下载
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>
               </span>
             </a>
-            <a class="dl-link" href="https://vshunt.oss-cn-guangzhou.aliyuncs.com/VShunt-1.2.0-b7-windows-x64.exe">
+            <a class="dl-link" href="https://vshunt.oss-cn-guangzhou.aliyuncs.com/VShunt-1.2.1-b8-windows-x64.exe">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.6l7.4-1v7H3v-6zm8.4-1.1L21 3v8.6h-9.6V4.5zM3 12.6h7.4v7L3 18.4v-5.8zm8.4 0H21V21l-9.6-1.4v-7z"/></svg>
               <span class="dl-os"><b>Windows</b><span>Setup · x64</span></span>
               <span class="dl-go">下载
@@ -1810,7 +1813,7 @@
         </div>
       </div>
       <div class="dl-meta">
-        <span>版本 1.2.0 · 构建 b7</span>
+        <span>版本 1.2.1 · 构建 b8</span>
         <span>macOS 26.0+ Apple Silicon · Windows 10 / 11（x64）</span>
       </div>
     </div>
@@ -1829,9 +1832,9 @@
     <dl class="spec-list reveal">
       <div><dt>产品类型</dt><dd>原生视频无损剪辑与素材管理工具，不是多轨剪辑软件</dd></div>
       <div><dt>支持平台</dt><dd>macOS 26.0+（Apple Silicon）· Windows 10 / 11（x64）</dd></div>
-      <div><dt>当前版本</dt><dd>1.2.0 · 2026-12-19</dd></div>
-      <div><dt>核心能力</dt><dd>帧级切分 · 源片复制 · 无损剪辑 · 按段压缩 · 纯音频提取 · 批量导出 · 分组归档 · 双后端字幕</dd></div>
-      <div><dt>输入格式</dt><dd>mp4 / mov 为主，常见格式可打开</dd></div>
+      <div><dt>当前版本</dt><dd>1.2.1 · 2026-12-31</dd></div>
+      <div><dt>核心能力</dt><dd>帧级切分 · 源片复制 · 无损剪辑 · 按段压缩 · 纯音频提取 · 批量导出 · 分组归档 · 自定义文件名 · 存储与缓存 · 双后端字幕</dd></div>
+      <div><dt>输入格式</dt><dd>mp4 / mov / mkv / avi / flv / webm / ts 等常见格式</dd></div>
       <div><dt>输出格式</dt><dd>原片复制或压缩为 MP4 / MOV；纯音频跟随源音轨（常见 AAC）</dd></div>
       <div><dt>数据处理</dt><dd>本地处理，不上传视频；云端识别仅上传音频至用户自有对象存储</dd></div>
       <div><dt>安装方式</dt><dd>DMG（macOS）；Setup 安装包（Windows）</dd></div>
@@ -1874,7 +1877,7 @@
       </details>
       <details>
         <summary>工程文件和导出结果保存在哪里？</summary>
-        <p>都放在源视频旁边，方便一起搬移和备份。工程数据在源视频同目录的 <code>vshunt-data/&lt;视频名&gt;/</code>：<code>project.json</code> 保存切割点、片段命名、分组与导出标记，同目录还有字幕和波形缓存；导出结果默认在源视频同目录的 <code>&lt;视频名&gt;/</code> 文件夹，按片段名称与时间戳命名，不会混进源素材。每次导出片段或提取音频前都会弹出「导出设置」，可以另选导出位置、决定是否按 A–Z 分组或按导出规格自动建子目录，目录树在导出前就能预览。把视频和这两个目录一起复制，就能在另一台机器上接着剪。</p>
+        <p>都放在源视频旁边，方便一起搬移和备份。工程数据在源视频同目录的 <code>vshunt-data/&lt;文件名&gt;-&lt;扩展名&gt;/</code> 下，按完整文件名隔离保存： <code>project.json</code> 保存切割点、片段命名、分组与导出标记，同目录还有字幕、波形与缓存；导出结果默认在源视频同目录的 <code>&lt;文件名&gt;-&lt;扩展名&gt;/</code> 文件夹，按片段名称与自定义文件名规则命名，不会混进源素材。每次导出片段或提取音频前都会弹出「导出设置」，可以另选导出位置、填写文件名并按需追加时间码、片段起始时间与序号，决定是否按 A–Z 分组或按导出规格自动建子目录，目录树在导出前就能预览。设置中的「存储与缓存」可按视频查看并清理项目数据、缓存与临时文件。把视频和这两个目录一起复制，就能在另一台机器上接着剪。</p>
       </details>
       <details>
         <summary>必须配置 API Key 才能用吗？</summary>
@@ -1886,7 +1889,7 @@
       </details>
       <details>
         <summary>支持哪些输入和输出格式？</summary>
-        <p>输入推荐 mp4 / mov，常见格式基本都能打开。不需要压缩的片段直接复制原片；需要压缩时按源视频的编码重新编码（H.264 素材输出 H.264，HEVC 素材输出 HEVC），容器可选 MP4 或 MOV，分辨率、帧率、码率都能自定义，也内置了原分辨率高画质 / 小体积、4K、1080p、720p、480p 六档场景预设，按源分辨率限制不放大；4K 交付在硬件可用时自动走硬编，否则回退软编。纯音频直接复制原音轨，格式跟随源文件，常见为 AAC。</p>
+        <p>输入支持 mp4 / mov / mkv / avi / flv / webm / ts / m2ts / mpg / 3gp / qt 等常见格式；系统无法直接播放的格式（macOS）会在确认后无损准备播放源，只转换封装、不重新编码，音轨不兼容时只转换音轨，HEVC 的 hev1 自动修正为 hvc1。不需要压缩的片段直接复制原片；需要压缩时按源视频的编码重新编码（H.264 素材输出 H.264，HEVC 素材输出 HEVC），容器可选 MP4 或 MOV，分辨率、帧率、码率都能自定义，也内置了原分辨率高画质 / 小体积、4K、1080p、720p、480p 六档场景预设，按源分辨率限制不放大；4K 交付在硬件可用时自动走硬编，否则回退软编。纯音频直接复制原音轨，格式跟随源文件，常见为 AAC。</p>
       </details>
       <details>
         <summary>macOS 版为什么要求 macOS 26.0？</summary>
@@ -1918,7 +1921,7 @@
       </div>
       <div class="foot-col">
         <h4>DETAILS</h4>
-        <p>版本 1.2.0</p>
+        <p>版本 1.2.1</p>
         <p>macOS 26.0+ · Apple Silicon</p>
         <p>Windows 10 / 11（x64）</p>
       </div>

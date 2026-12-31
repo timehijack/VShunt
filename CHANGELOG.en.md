@@ -6,6 +6,32 @@ This project follows the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 macOS and Windows are released together; installers and full release notes for each version are available on [GitHub Releases](https://github.com/timehijack/VShunt/releases).
 
+## [1.2.1] - 2026-12-31
+
+Build: `b8` (macOS / Windows)
+
+### Added
+
+- **More video formats**: supports opening mkv, avi, flv, webm, ts, m2ts, mts, mpg, mpeg, vob, 3gp, 3g2, qt and more (macOS open dialog, drag and drop, Dock, same-folder list and batch discovery; Windows open dialog, drag and drop and batch discovery); formats the system cannot play directly prepare a playable source without loss after confirmation: only the container is remuxed without re-encoding, incompatible audio is converted only, HEVC hev1 is corrected to hvc1; the playback source menu switches between original, remux and proxy, and supports cleaning cache and checking the source again (macOS)
+- **Master export compatibility**: HEVC sources exported as master now have the compatibility tag corrected automatically; when the master audio is not supported by the target container, the pre-export check suggests switching to a preset that transcodes audio
+- **Storage & Cache**: a new Storage & Cache page in Settings lists data folders for the current video and history automatically, and can scan a chosen folder manually; shows project data, cache and temporary file usage per video, with sorting by recent use, search, status filtering and pagination
+- Before cleaning, choose video cache, audio cache, temporary & metadata categories, or clean the whole data folder (deletes only app-registered data, keeps unregistered files, and the currently open video cannot be selected); orphaned data whose source video is gone is flagged; external drives that are disconnected or inaccessible are flagged and never mistaken for deleted data; cleaning is disabled while tasks are busy
+- Recognition audio is no longer deleted automatically when recognition finishes and is cleaned up manually instead
+- **Custom export file names**: the Export Settings sheet has a File Name field with one-click clear and optional appending of timecode, segment start time and index; append toggles are saved with configuration and the name lasts only for this session; unnamed segments in a batch export get automatic indices (zero-padded at 10 or more), single-segment exports require a full name, and full audio export keeps the source file name; file name, timecode, segment start time, index and segment name are joined in a fixed order, with no stray separators when a part is off or empty
+- **Fixed playhead dragging**: when zoomed in, dragging the fixed playhead grip on the timeline or waveform keeps the mouse cursor locked in place, letting you drag continuously from the same spot without moving the mouse back; dragging past either edge still responds immediately when you reverse direction; after release the cursor stays on the grip for another drag right away; normal dragging at 1× stays unchanged
+
+### Improved
+
+- **Dragging and continuous scrolling**: when dragging the timeline or waveform at high zoom or scrolling continuously with a trackpad, frames keep updating to the target frame instead of stalling during the drag or only updating after release (macOS)
+- **Export spec menu**: the export spec menus in the segment list, Before Export and Quick Cut become a tabbed panel that lays out all specs and parameter summaries in one view; direct keys `1` for Master, `2` for Audio Only, `3–6` for built-in presets and `A–Z` for My Presets, plus arrow keys and `Tab`, with scrolling when there are many presets; the default export item shows a Default badge, and marking a default export with `⌘F` (macOS) / `Ctrl+F` (Windows) while the panel is open updates it in sync; selection takes effect immediately and closes the panel
+- **Step-based video loading**: opening or switching videos shows step progress — reading video info → migrating project data when needed → preparing the playback source when needed (macOS, with progress while remuxing) → preparing the editor; the editor appears all at once when everything is ready, avoiding layout jumps; opening from the welcome page replaces it with a full-window loading page, while switching videos keeps the old editor under an overlay; cancel, retry / back are supported
+- **Recently Opened**: history is no longer capped at 20 entries; the welcome page shows the latest 20 and supports Load more (20 at a time); the Open Recent menu still shows the latest 20
+
+### Fixed
+
+- **Temporary file isolation**: videos sharing a file name with different extensions (such as `h264-aac.avi` and `h264-aac.mkv`) now keep separate project, subtitle, recognition, waveform, proxy and cache data, with no cross-use; the default export folder is likewise separated by full file name
+- **Legacy data migration**: opening older project data prompts to migrate (Migrate and Open / Cancel); Cancel leaves files untouched, and a failed migration can be retried
+
 ## [1.2.0] - 2026-12-19
 
 Build: `b7` (macOS / Windows)
@@ -139,6 +165,7 @@ Build: `b1` (macOS / Windows)
 - Batch proxy generation and batch subtitle recognition
 - Customizable shortcuts, light and dark appearance, five UI languages
 
+[1.2.1]: https://github.com/timehijack/VShunt/releases/tag/v1.2.1
 [1.2.0]: https://github.com/timehijack/VShunt/releases/tag/v1.2.0
 [1.1.1]: https://github.com/timehijack/VShunt/releases/tag/v1.1.1
 [1.1.0]: https://github.com/timehijack/VShunt/releases/tag/v1.1.0

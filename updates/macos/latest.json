@@ -1,51 +1,51 @@
 {
-  "build" : 7,
-  "channel" : "stable",
-  "critical" : false,
-  "downloads" : [
+  "build": 8,
+  "channel": "stable",
+  "critical": false,
+  "downloads": [
     {
-      "kind" : "oss",
-      "sha256" : "e7576ca3c1de6904c94d612d32235a08badc8b063d1c6a1685937e7d87bdc416",
-      "size" : 77623246,
-      "url" : "https://vshunt.oss-cn-guangzhou.aliyuncs.com/VShunt-1.2.0-b7-macos-universal.dmg"
+      "kind": "oss",
+      "sha256": "cc29963c63d2024aacc9ad6e3bf086e35fcaa0c356526c22610a46ee1d347a39",
+      "size": 75044000,
+      "url": "https://vshunt.oss-cn-guangzhou.aliyuncs.com/VShunt-1.2.1-b8-macos-universal.dmg"
     },
     {
-      "kind" : "github",
-      "sha256" : "e7576ca3c1de6904c94d612d32235a08badc8b063d1c6a1685937e7d87bdc416",
-      "size" : 77623246,
-      "url" : "https://github.com/timehijack/VShunt/releases/download/v1.2.0/VShunt-1.2.0-b7-macos-universal.dmg"
+      "kind": "github",
+      "sha256": "cc29963c63d2024aacc9ad6e3bf086e35fcaa0c356526c22610a46ee1d347a39",
+      "size": 75044000,
+      "url": "https://github.com/timehijack/VShunt/releases/download/v1.2.1/VShunt-1.2.1-b8-macos-universal.dmg"
     }
   ],
-  "notes" : {
-    "en" : [
-      "This release adds audio scrubbing, so dragging the timeline or waveform plays the audio at that position; when zoomed in, you can hold the playhead to drag the track with the timeline and waveform moving in sync, and the floating zoom bar and zoom popover make zooming and navigating the timeline and waveform more intuitive; subtitle recognition now splits on silent pauses by default, keeping the waveform aligned more accurately with speech.",
-      "New · Zoom navigation: Adds zoom controls and a mini track for the timeline and waveform.",
-      "New · Fixed playhead: The timeline and waveform now support holding the playhead to drag the track.",
-      "New · Audio scrubbing: Plays the audio at the corresponding position when dragging the timeline, waveform, or playhead, or adjusting with the wheel, frame stepping, fast-forward/rewind, or timecode; dragging backward plays in reverse, faster dragging raises the pitch, and dragging during playback pauses and resumes on release",
-      "Fix · Subtitle segmentation: Recognition splits on silent pauses by default, avoiding merging the gap between two utterances into one line; Advanced options in Settings let you turn this off or adjust the end-silence duration (300–5000 ms, default 800 ms)",
-      "Fix · Resume after pause at speed: After pausing during speed playback and pressing Space to continue, sometimes only audio played while the picture and progress froze; playback now resumes at the current speed",
-      "Fix · Zoom button: Fixed an issue where, after clicking the middle reset button to restore the full view, the next zoom-in click occasionally did not respond",
-      "UI · Fixed playhead sync: When zoomed in, dragging the timeline or waveform grip, or holding Shift + arrow keys to scroll, scrolls the other track in sync, keeping both playheads at their screen positions and stopping at the edge",
-      "UI · Zoom bar: The timeline zoom bar sits below the track and avoids the time field and volume controls; the waveform zoom bar sits above the waveform and hides when near the playhead",
-      "UI · Timeline zoom: When zoomed in, ticks that adapt to the time interval appear above the track, with continue-scrolling hints at both ends; the playhead no longer sticks to the edge when off-screen",
-      "UI · Waveform wheel: The wheel over the waveform steps the video by the current step level; Shift + wheel pans the waveform, and ⌘ + wheel zooms"
+  "notes": {
+    "en": [
+      "This release adds support for more video formats, Storage & Cache management, and custom export file names; the export spec menu and video loading are more intuitive, and dragging and continuous scrolling feel more responsive.",
+      "Optimization · Dragging and continuous scrolling: More responsive playback frame updates when dragging at high zoom and scrolling continuously with a trackpad",
+      "New · More video formats: Supports opening mkv, avi, flv, webm, ts, m2ts, mts, mpg, mpeg, vob, 3gp, 3g2, qt, and more video formats",
+      "New · Master export compatibility: Improves compatibility when exporting masters and warns before export when an incompatibility is detected",
+      "New · Storage & Cache: A new Storage & Cache page in Settings shows project data, cache, and temporary file usage per video",
+      "New · Custom export file names: Supports custom export file names, optionally appending timecode, segment start time, and index",
+      "New · Fixed playhead dragging: Improves fixed playhead dragging, with the mouse cursor locked in place while dragging",
+      "Fix · Improves temporary file isolation",
+      "UI · Export spec menu: Now a tabbed panel that lays out all specs and parameter summaries in one view, with shortcut keys and keyboard selection",
+      "UI · Step-based video loading: Opening or switching videos shows loading steps and enters the editor all at once when ready",
+      "UI · Recently Opened: No longer capped at 20; the welcome page adds \"Load more\""
     ],
-    "zh-Hans" : [
-      "新增音频搓擦，拖动时间线或波形即可听到对应位置的声音；放大后可固定播放头拖动轨道并联动时间线与波形，悬浮缩放栏与缩放弹层让时间线和波形的缩放、定位更直观顺手；字幕识别默认按静音停顿分句，波形与说话声对齐更精确。",
-      "新增 · 缩放导航：新增时间线和波形图的缩放控制和迷你轨道。",
-      "新增 · 固定播放头：时间线和波形图现支持按住播放头进行轨道拖拽。",
-      "新增 · 音频搓擦：拖动时间线、波形、播放头或用滚轮、逐帧、快进快退、时间码调整时播放对应位置的音频；反向拖动倒放、拖得越快音调越高，播放中拖动会暂停并在松手后恢复",
-      "修复 · 字幕分句：识别默认按静音停顿分句，避免两段对话之间的空白并进同一句；设置页「高级选项」可关闭或调整句尾静音时长（300–5000 ms，默认 800 ms）",
-      "修复 · 倍速播放暂停恢复：倍速播放中暂停后再按空格继续，偶发只有声音、画面与进度停住；现会按当前倍速正常续播",
-      "修复 · 缩放按钮：点击中间重置按钮恢复全景后，下一次点击放大偶发无响应的问题已修复",
-      "UI · 固定播放头联动：放大后拖动时间线或波形抓手、或按住 Shift + 方向键滚动时，另一侧轨道同步滚动，两侧播放头保持在各自屏幕位置，到边界停住",
-      "UI · 缩放导航栏：时间线缩放栏位于轨道下方并避让时间框与音量控件；波形缩放栏位于波形上方，靠近播放头时自动隐藏",
-      "UI · 时间线缩放：放大后轨道顶部显示随时间间隔变化的刻度，两端增加继续滚动提示；播放头离屏时不再贴边显示",
-      "UI · 波形滚轮：波形区域滚轮按步进档位控制视频步进，Shift + 滚轮平移波形，⌘ + 滚轮缩放"
+    "zh-Hans": [
+      "这一版支持打开更多视频格式，新增「存储与缓存」管理与自定义导出文件名；导出规格菜单与视频加载过程更直观，拖拽和连续滚动更跟手。",
+      "优化 · 拖拽与连续滚动跟手性：优化高倍缩放拖拽与触控板连续滚动的画面跟手性",
+      "新增 · 更多视频格式：支持打开 mkv、avi、flv、webm、ts、m2ts、mts、mpg、mpeg、vob、3gp、3g2、qt 等更多视频格式",
+      "新增 · 母版导出兼容性：优化母版导出兼容性，遇到不兼容情况会在导出前提示",
+      "新增 · 存储与缓存管理：设置中新增「存储与缓存」，可按视频查看项目数据、缓存与临时文件占用",
+      "新增 · 导出文件名自定义：支持自定义导出文件名，可选追加时间码、片段起始时间与序号",
+      "新增 · 固定播放头拖拽：优化固定播放头拖拽体验，拖拽时鼠标光标固定不动",
+      "修复 · 优化临时文件隔离",
+      "UI · 导出规格菜单：改为标签式面板，一屏平铺全部规格与参数摘要，支持快捷键与键盘选择",
+      "UI · 步骤式视频加载：打开或切换视频时分步展示加载进度，全部就绪后一次性进入编辑器",
+      "UI · 最近打开记录：不再限制 20 条，欢迎页新增「加载更多」"
     ]
   },
-  "platform" : "macos",
-  "publishedAt" : "2026-12-19T05:59:22Z",
-  "schema" : 3,
-  "version" : "1.2.0"
+  "platform": "macos",
+  "publishedAt": "2026-12-31T05:33:00Z",
+  "schema": 3,
+  "version": "1.2.1"
 }
